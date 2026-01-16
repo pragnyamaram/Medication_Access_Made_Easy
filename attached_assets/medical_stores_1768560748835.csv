@@ -1,0 +1,1001 @@
+store_id,store_name,latitude,longitude,city,state
+1001,"Korpal, Sodhi and Hayre Pharmacy",26.543377,68.725312,Bettiah,Odisha
+1002,"Bhandari, Zacharia and Boase Pharmacy",15.97585,74.473111,Suryapet,Rajasthan
+1003,Saxena PLC Pharmacy,29.357665,87.624285,Hubli–Dharwad,Uttarakhand
+1004,"Karan, Rana and Dasgupta Pharmacy",33.873207,70.521226,Bhatpara,Rajasthan
+1005,Devi-Dhawan Pharmacy,20.235733,68.864119,Kishanganj,Chhattisgarh
+1006,Bassi-Kar Pharmacy,14.340501,82.655303,Munger,Maharashtra
+1007,Vohra-Wali Pharmacy,8.769543,73.766292,Kadapa,Mizoram
+1008,Balakrishnan and Sons Pharmacy,26.846649,83.803303,Suryapet,Haryana
+1009,Bhat-Konda Pharmacy,14.392778,85.088705,Agra,Rajasthan
+1010,Kamdar-Sathe Pharmacy,31.473483,68.188464,Thoothukudi,Tripura
+1011,"Tella, Tara and Sachdeva Pharmacy",31.368758,88.246042,Bhiwani,Sikkim
+1012,"Sathe, Goswami and Bajaj Pharmacy",17.867265,72.508905,Anantapur,Kerala
+1013,Agarwal PLC Pharmacy,35.759179,77.761242,Durgapur,Uttar Pradesh
+1014,Sen-D’Alia Pharmacy,10.689629,70.804775,Surendranagar Dudhrej,Meghalaya
+1015,Jani-Madan Pharmacy,32.577337,85.508055,Deoghar,Jharkhand
+1016,Sidhu-Shere Pharmacy,31.40672,89.162222,Rajahmundry,Tripura
+1017,Dora LLC Pharmacy,23.550615,96.220357,Pimpri-Chinchwad,Uttar Pradesh
+1018,Sastry LLC Pharmacy,18.977497,84.009178,Bhimavaram,Sikkim
+1019,"Seth, Shroff and Chopra Pharmacy",32.052735,85.937073,Mira-Bhayandar,Odisha
+1020,Dugal-Kapoor Pharmacy,32.9895,84.743212,Sultan Pur Majra,Odisha
+1021,Ranganathan-Majumdar Pharmacy,28.432583,69.328907,Nandyal,Bihar
+1022,"Kakar, Contractor and Soni Pharmacy",14.60905,76.392251,Bijapur,Manipur
+1023,Bhakta and Sons Pharmacy,10.313967,74.750936,Kochi,Arunachal Pradesh
+1024,Bhandari-Amble Pharmacy,10.929041,76.061234,Jalgaon,Punjab
+1025,Khurana Group Pharmacy,26.434849,78.580133,Mira-Bhayandar,Bihar
+1026,"Saxena, Ramanathan and Dubey Pharmacy",18.735248,74.075704,Hajipur,Uttarakhand
+1027,Kata-Thakur Pharmacy,15.742357,95.162983,Kozhikode,Assam
+1028,Halder Ltd Pharmacy,26.793026,85.664799,Tiruchirappalli,Sikkim
+1029,"Bumb, Ranganathan and Datta Pharmacy",12.963021,89.144677,Haridwar,Chhattisgarh
+1030,"Dara, Bora and Raja Pharmacy",12.738672,79.004208,Chinsurah,Uttar Pradesh
+1031,"Chakraborty, Rajagopal and Badal Pharmacy",36.696177,86.559993,Bhilai,Bihar
+1032,"Gupta, Gupta and Zachariah Pharmacy",24.151543,87.853813,Bulandshahr,Assam
+1033,Gole LLC Pharmacy,32.442706,90.503997,Dindigul,Tamil Nadu
+1034,Gulati Inc Pharmacy,14.642394,68.930907,Bathinda,Kerala
+1035,Dey-Dua Pharmacy,17.148138,75.764485,Jaunpur,Chhattisgarh
+1036,Zachariah-Contractor Pharmacy,14.118502,95.344382,Burhanpur,Himachal Pradesh
+1037,"Rao, Sani and Hayre Pharmacy",33.414661,77.125659,Guntakal,Haryana
+1038,"Sankar, Gera and Shan Pharmacy",27.007721,79.473325,Khora ,Gujarat
+1039,Joshi-Ahluwalia Pharmacy,34.52188,81.306704,Ujjain,Madhya Pradesh
+1040,"Bhatnagar, Dewan and Bahri Pharmacy",15.681525,75.152198,Guwahati,Jharkhand
+1041,Shroff Inc Pharmacy,24.279676,75.619507,Kolhapur,Sikkim
+1042,Sane Inc Pharmacy,24.952994,94.036864,Bareilly,Uttar Pradesh
+1043,Shroff-Agarwal Pharmacy,19.582615,74.360302,Srinagar,Madhya Pradesh
+1044,Ganesh Ltd Pharmacy,36.928591,82.776263,Lucknow,Chhattisgarh
+1045,"Din, Hayre and Ramanathan Pharmacy",10.636373,69.366375,Tirupati,Assam
+1046,Thakkar-Contractor Pharmacy,11.179825,86.195935,Bikaner,Uttar Pradesh
+1047,Bhakta-Sanghvi Pharmacy,30.970302,80.242639,Hyderabad,Rajasthan
+1048,"Swaminathan, Cherian and Choudhary Pharmacy",9.842303,79.066959,Vellore,Tamil Nadu
+1049,Chad-Madan Pharmacy,36.88752,83.344316,Chandigarh,Nagaland
+1050,Uppal-Shah Pharmacy,36.161273,92.962611,Dhule,Haryana
+1051,"Yadav, Dani and Kata Pharmacy",8.33295,88.900933,Katni,Mizoram
+1052,"Tata, Sastry and Sha Pharmacy",27.769601,83.57214,Tadipatri,Tamil Nadu
+1053,"Mander, Grover and Kanda Pharmacy",15.737931,86.587892,Sikar,Kerala
+1054,"Ahluwalia, Bava and Babu Pharmacy",11.235013,80.608192,Serampore,Sikkim
+1055,"Kalla, Tiwari and Kunda Pharmacy",21.157987,95.660662,Rohtak,Mizoram
+1056,Sampath PLC Pharmacy,33.399735,75.638282,Sambhal,Rajasthan
+1057,"Bedi, Sengupta and Sampath Pharmacy",22.516997,73.180905,Davanagere,West Bengal
+1058,"Banik, Dutt and Toor Pharmacy",34.466207,93.245039,Giridih,Manipur
+1059,Issac Inc Pharmacy,16.654899,86.529535,Bharatpur,Karnataka
+1060,Savant-Warrior Pharmacy,25.660136,72.432339,Mango,Nagaland
+1061,Gour LLC Pharmacy,30.112813,83.641992,Bhavnagar,Maharashtra
+1062,Anand-Gaba Pharmacy,30.580168,83.380256,Arrah,Arunachal Pradesh
+1063,Shankar-Dey Pharmacy,8.016585,77.400526,Chandrapur,Nagaland
+1064,"Karan, Grewal and Borra Pharmacy",8.564826,94.94386,Mangalore,Uttarakhand
+1065,"De, Bobal and Kala Pharmacy",33.482934,92.1183,Rewa,Telangana
+1066,Deol-Mall Pharmacy,16.91791,69.67983,Kumbakonam,Sikkim
+1067,Dhaliwal-Sethi Pharmacy,33.462278,95.461534,Nadiad,West Bengal
+1068,Rastogi Ltd Pharmacy,10.48395,82.093723,Katni,Nagaland
+1069,Anne-Krishnan Pharmacy,10.007163,90.057463,Narasaraopet,Mizoram
+1070,Koshy Ltd Pharmacy,30.209198,71.723352,Ranchi,Assam
+1071,Baria Inc Pharmacy,21.783189,83.944304,Muzaffarnagar,Bihar
+1072,Bhasin Group Pharmacy,15.686642,93.300558,Ongole,Goa
+1073,Bobal-Bansal Pharmacy,20.271,74.142148,Buxar,Arunachal Pradesh
+1074,Rajan-Mani Pharmacy,23.639587,89.168001,Dindigul,Bihar
+1075,"Kaul, Deshpande and Tandon Pharmacy",13.833381,77.039772,Karnal,Uttar Pradesh
+1076,"Bava, Khurana and Chaudhuri Pharmacy",36.859331,86.846464,Malegaon,Madhya Pradesh
+1077,Shanker Ltd Pharmacy,20.704902,83.009699,Kottayam,Tamil Nadu
+1078,Singh LLC Pharmacy,11.509122,74.516223,Adoni,West Bengal
+1079,Yogi-Vohra Pharmacy,17.804481,85.060953,Warangal,Andhra Pradesh
+1080,Batta and Sons Pharmacy,14.673327,74.386304,Bidhannagar,Nagaland
+1081,Halder Ltd Pharmacy,10.058799,86.301986,Katni,Madhya Pradesh
+1082,Saha-Bahl Pharmacy,14.639312,94.25718,Sangli-Miraj & Kupwad,Haryana
+1083,Sami-Divan Pharmacy,32.929427,70.054863,Udupi,Goa
+1084,"Srinivas, Saran and Lall Pharmacy",14.902134,87.400356,Kalyan-Dombivli,Himachal Pradesh
+1085,"Salvi, Grewal and Dugar Pharmacy",14.212867,71.837044,Aizawl,Manipur
+1086,Dhawan and Sons Pharmacy,35.129913,84.56025,Bahraich,Meghalaya
+1087,Bedi-Ganesan Pharmacy,21.70746,90.753963,Kalyan-Dombivli,Telangana
+1088,"Bakshi, Sarna and Datta Pharmacy",31.417413,73.521888,Rajahmundry,Maharashtra
+1089,Yohannan Inc Pharmacy,10.810994,80.500484,Sri Ganganagar,Mizoram
+1090,Kade-Krishnan Pharmacy,20.28378,81.543715,Bhind,Telangana
+1091,"Sengupta, Sachar and Mand Pharmacy",29.1432,87.527572,Cuttack,Maharashtra
+1092,Dave-Vaidya Pharmacy,36.540791,70.854118,Kamarhati,Andhra Pradesh
+1093,"Chokshi, Mahajan and Deshmukh Pharmacy",19.676017,77.839776,Tirupati,Himachal Pradesh
+1094,"Kapur, Dhaliwal and Chaudhari Pharmacy",32.988504,75.211034,Amaravati,Haryana
+1095,Sandhu Ltd Pharmacy,13.516058,81.009793,Vijayawada,Punjab
+1096,"Gupta, Dutta and Kumer Pharmacy",20.234568,76.077809,Bhilwara,Jharkhand
+1097,Edwin-Vaidya Pharmacy,15.244387,94.774702,Saharsa,Goa
+1098,"Dhaliwal, Bala and Balay Pharmacy",20.850792,92.979124,Munger,Punjab
+1099,"Balakrishnan, Wason and Solanki Pharmacy",23.959434,69.467062,Bhavnagar,Goa
+1100,"Bhagat, Varma and Bandi Pharmacy",36.979192,92.2448,Malegaon,Goa
+1101,"Saran, Kumar and Rama Pharmacy",36.100891,94.864643,Sagar,Punjab
+1102,"Dutt, Dhingra and Dua Pharmacy",32.612176,72.823022,Suryapet,Odisha
+1103,Subramanian-Jain Pharmacy,22.083593,74.198672,Bally,Sikkim
+1104,Chahal Inc Pharmacy,19.630168,69.700427,Shimla,Tamil Nadu
+1105,Gulati PLC Pharmacy,18.99022,96.573956,Kolhapur,Goa
+1106,Amble-Tiwari Pharmacy,15.690889,90.738047,Ujjain,Uttarakhand
+1107,Viswanathan Group Pharmacy,21.195243,80.267217,Gandhinagar,Karnataka
+1108,Lal and Sons Pharmacy,35.762212,96.867258,Mau,Rajasthan
+1109,Choudhury-Dutt Pharmacy,24.117281,88.83384,Ambala,Kerala
+1110,Bhattacharyya and Sons Pharmacy,12.489108,76.604527,Junagadh,Assam
+1111,Dayal Inc Pharmacy,36.092572,84.796228,Ichalkaranji,Punjab
+1112,Kibe-Chaudhry Pharmacy,23.723661,89.691291,Rajahmundry,Mizoram
+1113,Lalla-Kashyap Pharmacy,9.657793,84.94115,Nandyal,Uttarakhand
+1114,"Hans, Sahni and Sachar Pharmacy",22.582661,92.728877,Bhilwara,Haryana
+1115,Shanker PLC Pharmacy,12.565549,95.862588,Jorhat,Odisha
+1116,Sankar LLC Pharmacy,10.323232,73.388924,Tiruchirappalli,Manipur
+1117,"Bassi, Bhatnagar and Krishnan Pharmacy",25.256018,87.581164,Agra,Uttarakhand
+1118,Dewan-Bose Pharmacy,14.820913,71.476712,Morbi,Arunachal Pradesh
+1119,"Sharaf, Kota and Srinivasan Pharmacy",33.818332,75.140245,Bangalore,Nagaland
+1120,Wali-Subramaniam Pharmacy,25.241055,85.962064,Bulandshahr,Bihar
+1121,"Brahmbhatt, Ahuja and Vasa Pharmacy",20.157523,84.926496,Agartala,Andhra Pradesh
+1122,"Deo, Singh and Saran Pharmacy",23.160699,95.106481,Thane,Assam
+1123,"Sibal, Goel and Dora Pharmacy",13.923517,88.769562,Jabalpur,Assam
+1124,Venkatesh-Chander Pharmacy,14.921893,79.47779,Gudivada,Odisha
+1125,Karan LLC Pharmacy,27.479016,76.699915,Thrissur,West Bengal
+1126,"Ray, Kalita and Goyal Pharmacy",17.169139,89.80407,Gorakhpur,Madhya Pradesh
+1127,Zacharia Ltd Pharmacy,10.10375,81.29028,Howrah,Himachal Pradesh
+1128,Guha-Jhaveri Pharmacy,36.955179,96.886797,Bhagalpur,Maharashtra
+1129,"Vala, Buch and Arya Pharmacy",10.124561,74.181475,Delhi,West Bengal
+1130,Dugar-Lalla Pharmacy,15.690812,95.064522,Madanapalle,West Bengal
+1131,Gera LLC Pharmacy,33.545061,93.498837,Unnao,Haryana
+1132,Vasa-Mani Pharmacy,18.716286,72.574658,Tiruchirappalli,Karnataka
+1133,Vohra-Bhatti Pharmacy,32.178604,88.402658,Gurgaon,Chhattisgarh
+1134,Kade-Ratta Pharmacy,25.738655,96.629759,Miryalaguda,Bihar
+1135,Tara PLC Pharmacy,26.965313,68.22687,Tirupati,Gujarat
+1136,Ahuja Group Pharmacy,31.69602,76.681984,Bhavnagar,Maharashtra
+1137,Kapoor PLC Pharmacy,27.238273,95.22897,Orai,Meghalaya
+1138,"Ravel, Manda and Bora Pharmacy",11.894442,71.347431,Munger,Assam
+1139,Vohra PLC Pharmacy,11.104043,84.043486,Tenali,Karnataka
+1140,Shroff-Subramaniam Pharmacy,15.898098,85.540065,Tumkur,Gujarat
+1141,Devi-Dani Pharmacy,28.810753,73.904322,Mahbubnagar,Andhra Pradesh
+1142,"Issac, Doshi and Rattan Pharmacy",26.392901,75.655533,Bhavnagar,Jharkhand
+1143,"Kashyap, Krishnamurthy and Yadav Pharmacy",22.167424,94.254758,Khora ,Bihar
+1144,Varkey-Chakrabarti Pharmacy,32.537008,70.676656,Bhilwara,Meghalaya
+1145,Raj and Sons Pharmacy,20.283697,76.023726,Serampore,Punjab
+1146,Konda LLC Pharmacy,8.102825,90.362457,Sambhal,Kerala
+1147,Sengupta-Mahal Pharmacy,26.476288,75.596703,Ludhiana,Chhattisgarh
+1148,Deshpande PLC Pharmacy,29.495696,83.998732,Ranchi,Maharashtra
+1149,Dyal-Arora Pharmacy,20.402921,68.280421,Coimbatore,Mizoram
+1150,"Wable, Karnik and Setty Pharmacy",10.182072,93.610085,Miryalaguda,Tamil Nadu
+1151,"Goda, Khatri and Sunder Pharmacy",34.213929,83.822118,Tadipatri,Uttarakhand
+1152,"Thakkar, Garg and Hora Pharmacy",32.203256,84.892777,Gangtok,Punjab
+1153,Sheth Inc Pharmacy,12.29472,71.69592,Anantapur,Manipur
+1154,"Trivedi, Ahuja and Mand Pharmacy",16.939492,94.070463,Solapur,Uttarakhand
+1155,Bumb-Saran Pharmacy,31.087547,92.960375,Ahmednagar,Maharashtra
+1156,Dash-Virk Pharmacy,34.068814,74.09222,Ongole,Haryana
+1157,Buch LLC Pharmacy,15.236362,70.981015,Suryapet,Kerala
+1158,"Srivastava, Chanda and Rajagopal Pharmacy",30.623371,93.639906,Tezpur,Maharashtra
+1159,"Dhaliwal, Dyal and Balasubramanian Pharmacy",19.784944,85.999184,Katni,Himachal Pradesh
+1160,Khatri LLC Pharmacy,12.482047,94.966549,North Dumdum,Andhra Pradesh
+1161,"Yogi, Tak and Tripathi Pharmacy",33.073565,96.309975,Uluberia,Meghalaya
+1162,Verma Ltd Pharmacy,31.51238,93.56107,Parbhani,Bihar
+1163,Kulkarni-Bhat Pharmacy,8.718804,89.36037,Kharagpur,Assam
+1164,"Gera, Brar and Kibe Pharmacy",17.633379,94.993661,Dibrugarh,West Bengal
+1165,Buch-Basu Pharmacy,31.264819,93.057857,Junagadh,Haryana
+1166,Balay Group Pharmacy,31.51173,75.737366,Ghaziabad,Haryana
+1167,Khalsa Ltd Pharmacy,30.833861,71.134773,Ambala,Maharashtra
+1168,Madan Group Pharmacy,33.292837,92.899204,Delhi,Uttarakhand
+1169,Wali-Jani Pharmacy,14.450578,91.681012,Kalyan-Dombivli,Goa
+1170,Kamdar-Venkataraman Pharmacy,21.348794,76.850535,Morbi,Tamil Nadu
+1171,Baral Inc Pharmacy,31.065019,74.600269,Singrauli,Kerala
+1172,"Hans, Chandran and Krishna Pharmacy",8.686269,73.600764,Durg,Rajasthan
+1173,"Sahni, Rajagopal and Kar Pharmacy",17.519597,93.066235,Kharagpur,Haryana
+1174,Baria and Sons Pharmacy,36.039784,76.094625,Satara,Uttar Pradesh
+1175,"Kala, Acharya and Balasubramanian Pharmacy",26.60297,79.590673,Bokaro,Goa
+1176,Dugal-Krish Pharmacy,36.453341,83.550256,Buxar,Haryana
+1177,Mann Group Pharmacy,35.237877,71.344911,Jalgaon,Andhra Pradesh
+1178,Saxena-Bhatnagar Pharmacy,36.141618,73.178467,Shimoga,Telangana
+1179,Chacko-Wason Pharmacy,35.913495,75.698525,Dhanbad,Tamil Nadu
+1180,Rout-Lad Pharmacy,11.143674,80.602349,Bulandshahr,Punjab
+1181,Sarin-Seshadri Pharmacy,29.127807,77.096642,Ahmednagar,Tamil Nadu
+1182,"Suri, Mallick and Dasgupta Pharmacy",25.580057,82.831269,Deoghar,Jharkhand
+1183,"Ben, Guha and Varughese Pharmacy",19.170668,84.721053,Kozhikode,Goa
+1184,"Dutta, Saxena and Vig Pharmacy",15.386953,88.554773,Tezpur,Kerala
+1185,Kapadia-Mammen Pharmacy,8.049047,94.84168,Satara,Manipur
+1186,Gulati-Krishnan Pharmacy,23.615108,88.86347,Ghaziabad,Tripura
+1187,Golla-Kashyap Pharmacy,29.516552,87.448227,Kolhapur,Kerala
+1188,Comar and Sons Pharmacy,18.562423,70.029241,Singrauli,Nagaland
+1189,Khanna and Sons Pharmacy,27.262893,77.575801,Bhubaneswar,Telangana
+1190,Sachdev Group Pharmacy,17.103554,92.592443,Hajipur,Assam
+1191,"Som, Wadhwa and Chander Pharmacy",28.872874,76.709346,Ludhiana,Assam
+1192,Rao and Sons Pharmacy,16.969255,79.843394,Aligarh,Haryana
+1193,"Borra, Ganguly and Jha Pharmacy",19.669611,76.574001,Kanpur,Jharkhand
+1194,Kalita-Behl Pharmacy,11.691346,80.192944,Khandwa,Arunachal Pradesh
+1195,Mahal-Rattan Pharmacy,35.270546,87.64222,Nagpur,Karnataka
+1196,"Kalita, Shukla and Chandra Pharmacy",34.181361,85.849933,Aligarh,Goa
+1197,Mann Inc Pharmacy,16.727546,83.890179,Jaunpur,Nagaland
+1198,Kar-Magar Pharmacy,8.011772,76.320498,Bhilai,Manipur
+1199,Hayer Group Pharmacy,20.466756,84.819559,Ahmedabad,Uttarakhand
+1200,Sinha-Sibal Pharmacy,26.986463,81.484658,Ramgarh,Punjab
+1201,Swamy Group Pharmacy,20.822634,74.197341,Firozabad,Odisha
+1202,Soni Group Pharmacy,21.722399,94.134244,Proddatur,Nagaland
+1203,"Kale, Chana and Tak Pharmacy",31.084718,72.92105,Nashik,Jharkhand
+1204,Dewan Group Pharmacy,10.459071,82.948108,Kulti,Telangana
+1205,Vasa-Sha Pharmacy,26.355285,77.720459,Fatehpur,Bihar
+1206,"Viswanathan, Kant and Soni Pharmacy",31.73428,89.783006,Eluru,Rajasthan
+1207,"Wagle, Cheema and Kala Pharmacy",27.511074,74.514579,Guntakal,West Bengal
+1208,Gulati-Keer Pharmacy,13.774768,68.708336,Warangal,Tamil Nadu
+1209,Bhargava Inc Pharmacy,15.100434,81.778954,Machilipatnam,Assam
+1210,"Amble, Andra and Varughese Pharmacy",32.642393,70.112019,Khora ,Gujarat
+1211,Sen-Tripathi Pharmacy,20.018789,86.263196,Firozabad,Manipur
+1212,Tank PLC Pharmacy,13.638622,88.194273,Madhyamgram,Meghalaya
+1213,Saran-Brahmbhatt Pharmacy,22.336938,75.075549,Amaravati,Gujarat
+1214,"Chatterjee, Koshy and Apte Pharmacy",27.025682,68.1608,Davanagere,Haryana
+1215,Dube Inc Pharmacy,29.77797,90.331339,Jamalpur,Bihar
+1216,Tailor Group Pharmacy,11.091032,80.32924,Rampur,Assam
+1217,Sundaram-Vaidya Pharmacy,13.100714,95.781015,Udaipur,Bihar
+1218,Bobal LLC Pharmacy,23.020775,69.456333,Jalgaon,Uttarakhand
+1219,Chaudry-Sandal Pharmacy,15.22675,92.601754,Mahbubnagar,Arunachal Pradesh
+1220,Comar-Venkatesh Pharmacy,21.237393,91.241081,Panihati,Gujarat
+1221,"Wali, Bumb and Mannan Pharmacy",27.359754,96.648881,Bhilwara,Telangana
+1222,Mammen-Batta Pharmacy,25.268117,95.551149,Surendranagar Dudhrej,Odisha
+1223,Dixit Inc Pharmacy,33.851352,85.766917,Kochi,Odisha
+1224,Bakshi-Hegde Pharmacy,28.858945,82.638567,Ludhiana,Assam
+1225,"Banik, Amble and Kumar Pharmacy",32.086506,83.888287,Tirunelveli,Manipur
+1226,Gola-Vora Pharmacy,34.019035,89.566008,Danapur,Manipur
+1227,Kade-Sha Pharmacy,21.765559,75.516555,Mango,Manipur
+1228,"Kala, Sharma and Basu Pharmacy",15.169952,86.492182,Munger,Himachal Pradesh
+1229,Kade-Andra Pharmacy,30.208597,83.117695,Aurangabad,Punjab
+1230,"Lanka, Karnik and Balay Pharmacy",26.175705,75.963326,Parbhani,Maharashtra
+1231,Bora and Sons Pharmacy,10.247017,76.286116,Pallavaram,Nagaland
+1232,Wason-Malhotra Pharmacy,15.879738,77.271577,Kozhikode,Punjab
+1233,Kunda-Choudhry Pharmacy,23.664414,72.012848,Jaipur,Assam
+1234,Acharya-Manda Pharmacy,14.706583,88.124545,Nadiad,Himachal Pradesh
+1235,"Apte, Ramaswamy and Bawa Pharmacy",28.486155,69.862637,Jehanabad,Uttarakhand
+1236,"Vala, Balasubramanian and Bose Pharmacy",19.820382,83.735723,Tadepalligudem,Kerala
+1237,Bhatnagar-Mammen Pharmacy,20.057453,73.998197,Medininagar,Sikkim
+1238,Dugar-Wali Pharmacy,20.184162,94.240316,Shimla,Assam
+1239,Majumdar PLC Pharmacy,24.938303,88.170167,Tadipatri,Meghalaya
+1240,Kala PLC Pharmacy,32.845229,90.202243,Chittoor,Meghalaya
+1241,"Dyal, Singh and Kala Pharmacy",19.03105,68.170986,Sambalpur,Telangana
+1242,"Ramakrishnan, Arora and Gala Pharmacy",18.201005,89.850779,Ramgarh,Sikkim
+1243,Sodhi Ltd Pharmacy,32.749991,95.64948,Dharmavaram,Meghalaya
+1244,"Gupta, Sheth and Bawa Pharmacy",20.151617,89.677954,Aizawl,Kerala
+1245,"Sandal, Goda and Khatri Pharmacy",23.837837,85.494325,Salem,Andhra Pradesh
+1246,Dubey Group Pharmacy,14.395622,74.363227,Chittoor,Tripura
+1247,"Keer, Kara and Shenoy Pharmacy",20.639243,68.84172,Delhi,Odisha
+1248,Zachariah-Tandon Pharmacy,17.747757,87.695115,Vijayawada,Odisha
+1249,"Korpal, Tak and Gaba Pharmacy",19.725183,72.786297,Rampur,Uttar Pradesh
+1250,"Sachdeva, Loyal and Raju Pharmacy",21.554314,71.701206,Ratlam,Punjab
+1251,Barad and Sons Pharmacy,26.045452,68.782027,Bellary,Kerala
+1252,Walla-Gopal Pharmacy,19.426587,84.367368,Dehradun,Punjab
+1253,Vohra Inc Pharmacy,8.785959,86.63974,Madhyamgram,Karnataka
+1254,Dora Group Pharmacy,11.935285,81.389255,Buxar,West Bengal
+1255,Khosla Inc Pharmacy,9.458254,78.994012,Bhiwandi,Assam
+1256,Khatri LLC Pharmacy,14.138148,77.478528,Karawal Nagar,Meghalaya
+1257,Setty-Agarwal Pharmacy,30.075662,78.99466,Bulandshahr,Andhra Pradesh
+1258,Bali Group Pharmacy,29.808285,92.125804,Kozhikode,Assam
+1259,"Sant, Chacko and Varghese Pharmacy",15.315874,70.375281,Karnal,Telangana
+1260,Brar PLC Pharmacy,8.562115,83.643152,Phagwara,Arunachal Pradesh
+1261,Bandi-Malhotra Pharmacy,36.997327,78.14885,Guntur,Kerala
+1262,Mander Group Pharmacy,26.854179,90.655758,Gudivada,Maharashtra
+1263,"Kumar, Shetty and Dugar Pharmacy",26.900885,89.872763,Pudukkottai,Tripura
+1264,"Sinha, Ranganathan and Rama Pharmacy",35.53874,73.78146,Rohtak,Karnataka
+1265,Mannan-Balasubramanian Pharmacy,8.591021,72.419088,Vijayawada,Haryana
+1266,"Dash, Rau and Saxena Pharmacy",11.660408,87.414306,Rajkot,Haryana
+1267,"Sarma, Contractor and Doctor Pharmacy",24.355118,74.320972,Bareilly,Sikkim
+1268,Hans PLC Pharmacy,28.284484,90.240045,Madanapalle,Goa
+1269,Ravi LLC Pharmacy,12.865885,85.610177,Bidhannagar,Telangana
+1270,Mander Group Pharmacy,29.689844,71.321453,Chennai,Odisha
+1271,"Chana, Sani and Rastogi Pharmacy",31.759734,95.976902,Jodhpur,Bihar
+1272,Sachdeva Inc Pharmacy,11.134864,68.744674,Ambala,Nagaland
+1273,Banik-Borde Pharmacy,17.04676,87.643071,Chandrapur,Manipur
+1274,Ramakrishnan LLC Pharmacy,35.787012,79.502979,Secunderabad,Himachal Pradesh
+1275,Gole-Grover Pharmacy,28.735426,70.203898,Dehradun,Kerala
+1276,"Kala, Sheth and Lad Pharmacy",28.027818,86.190029,Bongaigaon,Madhya Pradesh
+1277,Shere Inc Pharmacy,10.955138,90.401946,Kishanganj,Punjab
+1278,"Goda, Khatri and Vora Pharmacy",32.658504,85.411937,Kottayam,Maharashtra
+1279,Grewal-Chacko Pharmacy,11.510597,96.531486,Deoghar,Karnataka
+1280,Warrior Group Pharmacy,30.696425,78.068909,Guwahati,Odisha
+1281,Lal-Goda Pharmacy,20.422962,78.746555,Khandwa,Mizoram
+1282,Barad Inc Pharmacy,22.672863,77.895704,Raebareli,Haryana
+1283,Viswanathan PLC Pharmacy,32.637693,91.847597,Ambarnath,Goa
+1284,Agrawal-Roy Pharmacy,11.060627,95.862839,Bardhaman,Karnataka
+1285,Shah Ltd Pharmacy,26.431968,92.032512,Davanagere,Telangana
+1286,Hegde-Sur Pharmacy,28.511951,80.629127,Davanagere,Andhra Pradesh
+1287,Chad PLC Pharmacy,29.280064,95.998738,Pudukkottai,Jharkhand
+1288,"Bhargava, Sha and Gopal Pharmacy",15.832389,91.437777,Tiruvottiyur,Sikkim
+1289,"Setty, Khatri and Doctor Pharmacy",23.607014,82.021428,Motihari,Uttar Pradesh
+1290,Lanka Inc Pharmacy,20.63166,89.19976,Muzaffarpur,Manipur
+1291,Ramachandran Inc Pharmacy,15.783471,92.699682,Belgaum,Manipur
+1292,Bhattacharyya and Sons Pharmacy,32.0912,70.513224,Jhansi,Manipur
+1293,Varma-Ghosh Pharmacy,33.567304,75.07204,Amroha,Goa
+1294,Master Group Pharmacy,21.476546,85.699619,Akola,Gujarat
+1295,Lalla Ltd Pharmacy,18.99069,68.8323,Surendranagar Dudhrej,Gujarat
+1296,Kamdar LLC Pharmacy,32.677632,73.273356,Bidhannagar,Chhattisgarh
+1297,Kunda PLC Pharmacy,14.151476,91.137138,Madhyamgram,Goa
+1298,Ravel-Dutt Pharmacy,17.869826,93.529279,Bangalore,Chhattisgarh
+1299,Kala Group Pharmacy,28.334329,76.011789,Jehanabad,Madhya Pradesh
+1300,"Wadhwa, Dey and Soman Pharmacy",8.294382,95.493815,Bhalswa Jahangir Pur,Haryana
+1301,Magar and Sons Pharmacy,10.482776,88.882165,Begusarai,Andhra Pradesh
+1302,Khosla-Shankar Pharmacy,22.168758,89.986775,Chinsurah,Bihar
+1303,Karnik Group Pharmacy,28.027671,86.731184,Rajpur Sonarpur,Goa
+1304,Dyal-Dhar Pharmacy,22.233819,90.995053,Dindigul,Manipur
+1305,"Rama, Rattan and Trivedi Pharmacy",10.698547,74.426296,Erode,Himachal Pradesh
+1306,Khurana-Sankaran Pharmacy,28.061828,76.879975,Asansol,Kerala
+1307,Bhatia LLC Pharmacy,24.865112,81.724554,Gopalpur,Chhattisgarh
+1308,"Chandra, Wagle and Gole Pharmacy",23.396736,80.339611,Thanjavur,Jharkhand
+1309,Kurian-Sani Pharmacy,29.632128,77.592948,Ongole,Goa
+1310,Baral and Sons Pharmacy,28.382793,75.856576,Srinagar,Rajasthan
+1311,Kohli and Sons Pharmacy,15.290707,71.499021,Phagwara,Jharkhand
+1312,Bala Group Pharmacy,13.584945,71.467087,Avadi,Arunachal Pradesh
+1313,Chaudhary Ltd Pharmacy,23.540055,90.103499,Cuttack,Karnataka
+1314,Varty-Deo Pharmacy,13.369345,74.275155,Baranagar,Uttarakhand
+1315,Basak LLC Pharmacy,22.041759,89.012965,Narasaraopet,Karnataka
+1316,Bahl-Sagar Pharmacy,36.321604,83.214469,Suryapet,Arunachal Pradesh
+1317,Kibe-Singh Pharmacy,16.206962,70.915257,Mysore,Tripura
+1318,Atwal-Barman Pharmacy,13.62941,74.597012,Anantapuram,Chhattisgarh
+1319,Ramesh-Bir Pharmacy,13.203805,68.410303,Sri Ganganagar,Manipur
+1320,Sarma-Bera Pharmacy,23.489918,75.955028,Hindupur,Manipur
+1321,"Chand, Sathe and Krishna Pharmacy",36.254553,84.04741,Raebareli,Haryana
+1322,Thaker-Som Pharmacy,28.225104,71.662105,Pudukkottai,Bihar
+1323,Deo Ltd Pharmacy,33.185375,82.235482,Mira-Bhayandar,Gujarat
+1324,Shanker-Chaudhary Pharmacy,33.308872,84.647862,Dindigul,Goa
+1325,Vaidya-Sheth Pharmacy,21.612511,80.773595,Ballia,Kerala
+1326,Chawla-Bera Pharmacy,13.346546,69.489925,Kavali,Nagaland
+1327,"Doshi, Din and Bail Pharmacy",35.290844,81.854146,Thrissur,Bihar
+1328,"Babu, Rege and Bhagat Pharmacy",31.841354,79.620516,Machilipatnam,Uttar Pradesh
+1329,Bajwa LLC Pharmacy,10.148383,86.253926,Raebareli,Himachal Pradesh
+1330,Uppal LLC Pharmacy,9.554663,72.32673,Ujjain,Kerala
+1331,Bhardwaj-Das Pharmacy,24.322348,76.81123,Kavali,Jharkhand
+1332,Banik-Divan Pharmacy,36.823626,71.435095,Lucknow,Nagaland
+1333,Sunder-Choudhry Pharmacy,30.16886,85.583212,Dewas,Madhya Pradesh
+1334,Chaudhry and Sons Pharmacy,30.931484,74.544927,Nagaon,Karnataka
+1335,"Bhatt, Deep and Sani Pharmacy",23.154604,81.064919,Jamalpur,Sikkim
+1336,Ramaswamy-Saini Pharmacy,20.838909,92.944833,Ahmednagar,Maharashtra
+1337,Dora PLC Pharmacy,36.710907,76.856027,Danapur,Kerala
+1338,Dutt PLC Pharmacy,26.009792,85.679296,Noida,Arunachal Pradesh
+1339,"Sehgal, Mangal and Sarna Pharmacy",29.46259,95.480116,Satara,Meghalaya
+1340,Shenoy PLC Pharmacy,14.025849,74.119731,Avadi,Telangana
+1341,"Baria, Dewan and Garg Pharmacy",27.152416,72.554656,Haldia,Sikkim
+1342,"Balan, Randhawa and Dar Pharmacy",13.040593,70.176881,Sagar,Arunachal Pradesh
+1343,Ravi Inc Pharmacy,8.077596,81.064607,Khora ,Mizoram
+1344,Raju Ltd Pharmacy,25.220525,76.446519,Nashik,Telangana
+1345,Kothari-Batra Pharmacy,14.712811,88.501719,Dhule,Gujarat
+1346,Deshmukh-Sridhar Pharmacy,28.386639,81.166908,Shimla,Uttarakhand
+1347,"Tak, Saha and Kannan Pharmacy",27.934163,94.79342,Gulbarga,Jharkhand
+1348,Din and Sons Pharmacy,30.847013,86.126682,Kottayam,Karnataka
+1349,Yogi-Balay Pharmacy,27.174308,95.076385,Bharatpur,Maharashtra
+1350,"Dhillon, Lall and Buch Pharmacy",20.32903,83.792309,Gwalior,Assam
+1351,Gala-Varkey Pharmacy,26.781407,94.343932,Ambattur,Assam
+1352,Sekhon-Dara Pharmacy,31.972304,70.070885,Mathura,Chhattisgarh
+1353,Srinivas Inc Pharmacy,12.811761,76.920743,Gwalior,Telangana
+1354,Cheema Ltd Pharmacy,29.719774,84.507004,Machilipatnam,Nagaland
+1355,Setty-Singh Pharmacy,16.369707,71.606256,Jalandhar,Mizoram
+1356,Balay-Madan Pharmacy,27.971662,88.292277,Bahraich,Haryana
+1357,Saxena-Cheema Pharmacy,35.337611,82.513693,Tadepalligudem,Maharashtra
+1358,"Hans, Bandi and Borde Pharmacy",22.320061,70.332814,Vadodara,Karnataka
+1359,Ray-Dubey Pharmacy,9.155963,80.528831,Nandyal,Maharashtra
+1360,Wable LLC Pharmacy,17.347326,75.260669,Aurangabad,Uttarakhand
+1361,"Cheema, D’Alia and Sarkar Pharmacy",10.64848,95.895422,Etawah,Jharkhand
+1362,Sankaran-Saran Pharmacy,32.2428,84.680774,Shivpuri,Tripura
+1363,Bains Group Pharmacy,35.572802,96.9876,Pondicherry,Manipur
+1364,Baria Ltd Pharmacy,27.496166,75.81582,Nangloi Jat,Tripura
+1365,Chaudhary-Shenoy Pharmacy,9.166719,89.931796,Danapur,Rajasthan
+1366,Baral-Deep Pharmacy,21.644524,86.893775,Yamunanagar,Andhra Pradesh
+1367,"Zacharia, Bakshi and Kannan Pharmacy",34.566111,73.263185,Katihar,Manipur
+1368,Gera-Vala Pharmacy,24.974559,86.408757,Faridabad,Punjab
+1369,"Trivedi, Guha and Krishnamurthy Pharmacy",22.260048,70.64603,Nizamabad,Kerala
+1370,Dash-Kant Pharmacy,18.090871,77.665943,Vadodara,Gujarat
+1371,Wason-Babu Pharmacy,27.433872,92.87426,Kishanganj,Sikkim
+1372,Dhingra LLC Pharmacy,17.564306,88.116537,Eluru,Kerala
+1373,"Babu, Acharya and Thaker Pharmacy",16.358316,95.410613,Bhiwani,Rajasthan
+1374,"Chawla, Bhatnagar and Kohli Pharmacy",31.593415,83.952802,Bikaner,Sikkim
+1375,Arora LLC Pharmacy,21.189951,77.120998,Faridabad,Mizoram
+1376,Chandra-Kant Pharmacy,17.37494,96.135357,Purnia,Arunachal Pradesh
+1377,Sachar-Walia Pharmacy,19.721077,82.923291,Jamshedpur,Himachal Pradesh
+1378,"Kata, Kaur and Bhargava Pharmacy",36.655457,87.072151,Patiala,Bihar
+1379,Jhaveri LLC Pharmacy,23.735214,79.98418,Nizamabad,Haryana
+1380,Loke-Chaudhuri Pharmacy,13.439894,78.491601,Sambhal,Haryana
+1381,"Kakar, Sawhney and Chandra Pharmacy",29.936851,86.136854,Singrauli,Arunachal Pradesh
+1382,Sood-Tripathi Pharmacy,30.039726,73.903189,Darbhanga,Nagaland
+1383,Kashyap Ltd Pharmacy,23.92737,94.90251,Shimoga,Rajasthan
+1384,Varty-Kale Pharmacy,20.705367,88.249251,Chittoor,Rajasthan
+1385,Walla PLC Pharmacy,11.521356,96.221258,Bally,Andhra Pradesh
+1386,Hegde and Sons Pharmacy,25.657278,74.939626,Nagercoil,Haryana
+1387,Ganesan Inc Pharmacy,12.592967,83.974331,Bokaro,Haryana
+1388,"Loyal, Chad and Batta Pharmacy",24.015291,70.703067,Farrukhabad,Tamil Nadu
+1389,Shukla LLC Pharmacy,36.775457,94.474966,Avadi,Gujarat
+1390,Sharma-Dara Pharmacy,21.381989,71.406518,Chittoor,Telangana
+1391,Date and Sons Pharmacy,32.132152,82.45289,Mira-Bhayandar,Madhya Pradesh
+1392,Kari LLC Pharmacy,28.781496,82.757288,Howrah,Odisha
+1393,Lanka LLC Pharmacy,15.929322,92.206994,Madurai,West Bengal
+1394,Bhandari PLC Pharmacy,36.427094,75.068196,Nadiad,Kerala
+1395,"Balasubramanian, Mand and Gole Pharmacy",23.986687,79.123994,Thane,Odisha
+1396,Dhar-Dara Pharmacy,34.734176,82.738986,Coimbatore,Nagaland
+1397,Bhavsar-Butala Pharmacy,33.500461,93.056781,Silchar,Assam
+1398,"Dada, Edwin and Ravel Pharmacy",16.011175,90.910179,Machilipatnam,Tamil Nadu
+1399,Bhatnagar Group Pharmacy,20.03333,95.093203,Nandyal,Assam
+1400,"Kari, Dhillon and Suresh Pharmacy",22.724393,91.795935,Varanasi,Kerala
+1401,Vora-Varughese Pharmacy,16.202331,76.65812,Bharatpur,Bihar
+1402,"Vora, Doshi and Subramaniam Pharmacy",25.021194,96.968168,Deoghar,Madhya Pradesh
+1403,Bassi-Bahl Pharmacy,22.19957,72.309267,Tumkur,Uttar Pradesh
+1404,"Shankar, Suresh and Divan Pharmacy",23.618837,78.008594,Bellary,Gujarat
+1405,"Suresh, Tripathi and Khatri Pharmacy",24.005605,83.759472,Hindupur,Andhra Pradesh
+1406,Kanda PLC Pharmacy,21.204994,77.331543,Hubli–Dharwad,Madhya Pradesh
+1407,Rajan-Majumdar Pharmacy,13.470919,88.227454,Sasaram,Manipur
+1408,"Chand, Ravel and Zacharia Pharmacy",24.582132,74.773311,Jaunpur,Telangana
+1409,Master-Rattan Pharmacy,30.49079,69.265772,Firozabad,Jharkhand
+1410,Shankar-Ramakrishnan Pharmacy,29.596449,88.451609,Mysore,Uttarakhand
+1411,"Atwal, Sarna and Maharaj Pharmacy",31.530858,79.196284,Muzaffarnagar,Karnataka
+1412,"Jayaraman, Dixit and Dalal Pharmacy",27.246976,91.801679,Ozhukarai,Kerala
+1413,Wable-Kalla Pharmacy,36.443726,82.364531,Madanapalle,Uttarakhand
+1414,Borah Inc Pharmacy,9.073569,82.566443,Bhagalpur,Uttar Pradesh
+1415,"Comar, Shukla and Chakrabarti Pharmacy",25.115232,93.221309,Barasat,Assam
+1416,Swaminathan Ltd Pharmacy,33.351521,80.76888,Vellore,Uttar Pradesh
+1417,Raj Group Pharmacy,23.252582,81.250914,Junagadh,Tripura
+1418,Majumdar Inc Pharmacy,28.950871,79.88938,Adoni,West Bengal
+1419,Dua-Tripathi Pharmacy,26.988658,72.476475,Tumkur,Tamil Nadu
+1420,Yogi PLC Pharmacy,21.615227,96.106905,Rohtak,Assam
+1421,Jhaveri PLC Pharmacy,17.818276,88.088433,Rohtak,Arunachal Pradesh
+1422,"Khatri, Goda and Bhakta Pharmacy",26.845263,92.701193,Nashik,Jharkhand
+1423,Bir LLC Pharmacy,32.717899,92.920923,Bongaigaon,West Bengal
+1424,"Dhar, Lad and Dash Pharmacy",19.020273,77.183173,Surendranagar Dudhrej,Haryana
+1425,Rajan PLC Pharmacy,28.842805,90.022652,Salem,Nagaland
+1426,Seth LLC Pharmacy,33.299108,69.041074,Bahraich,Kerala
+1427,Dayal LLC Pharmacy,9.984202,86.303669,Bhiwani,Nagaland
+1428,"Raja, Sarkar and Vora Pharmacy",34.706944,96.925352,Rajahmundry,Chhattisgarh
+1429,"Ratti, Bhat and Halder Pharmacy",29.656225,80.585173,Sonipat,Kerala
+1430,Kar-Kunda Pharmacy,10.854851,86.378687,Madhyamgram,Meghalaya
+1431,Batta Inc Pharmacy,33.304798,80.866678,Pudukkottai,Mizoram
+1432,Aurora LLC Pharmacy,28.126034,94.199298,Anantapuram,Haryana
+1433,"Chakrabarti, Ghose and Sarin Pharmacy",9.333738,91.08816,Shimla,Rajasthan
+1434,Ahluwalia-Chatterjee Pharmacy,16.507666,78.870392,Ramgarh,West Bengal
+1435,Dugar LLC Pharmacy,12.221524,83.403823,Aizawl,Gujarat
+1436,Magar-Shanker Pharmacy,24.411914,90.983065,Khora ,Andhra Pradesh
+1437,Hans PLC Pharmacy,12.929526,70.290082,Malda,Haryana
+1438,Ramakrishnan-Koshy Pharmacy,33.254348,85.971601,Jabalpur,Maharashtra
+1439,Balakrishnan-Sachdev Pharmacy,14.984064,94.472041,Ulhasnagar,West Bengal
+1440,Jani PLC Pharmacy,12.150414,81.373347,Silchar,Tripura
+1441,Khatri Group Pharmacy,15.365343,75.404475,Nandyal,Kerala
+1442,Bahl PLC Pharmacy,8.272526,91.334359,Ramgarh,Tamil Nadu
+1443,Devi Ltd Pharmacy,34.135073,87.650716,Muzaffarpur,Nagaland
+1444,Hora LLC Pharmacy,12.581293,80.810164,Satara,Uttar Pradesh
+1445,Sur and Sons Pharmacy,18.021403,85.039579,Ongole,Manipur
+1446,Chana-Sarma Pharmacy,26.529222,80.304959,Sagar,Manipur
+1447,"Divan, Wali and Issac Pharmacy",15.252849,92.513814,Haridwar,Haryana
+1448,Suresh Inc Pharmacy,13.777293,79.156104,Parbhani,Meghalaya
+1449,Raj Inc Pharmacy,22.013034,74.878965,Anand,Mizoram
+1450,Wali-Din Pharmacy,24.585758,84.669546,Motihari,Bihar
+1451,Chandran-Gole Pharmacy,36.788069,76.561692,Bhiwani,Arunachal Pradesh
+1452,Baria PLC Pharmacy,36.36039,87.088665,Sagar,Rajasthan
+1453,Singhal-Dave Pharmacy,15.959931,84.411941,Jaipur,Uttar Pradesh
+1454,Divan Ltd Pharmacy,27.888185,89.595396,Karaikudi,Kerala
+1455,Gaba Ltd Pharmacy,9.422283,85.585788,Jaunpur,Jharkhand
+1456,Rege Group Pharmacy,22.405091,94.220503,Farrukhabad,Sikkim
+1457,Gour-Dave Pharmacy,16.29963,91.166943,Danapur,Tripura
+1458,"Sundaram, Sabharwal and Kurian Pharmacy",25.604885,78.217308,Panihati,Karnataka
+1459,"Gola, Grewal and Chaudhary Pharmacy",26.461918,86.005844,Kozhikode,Bihar
+1460,Rama-Kala Pharmacy,27.655169,88.906923,Latur,Haryana
+1461,"Date, Sharaf and Viswanathan Pharmacy",27.116265,92.311776,Karimnagar,Sikkim
+1462,Dube-Kata Pharmacy,26.219195,94.198707,Sasaram,Assam
+1463,Shetty-Dutt Pharmacy,26.743878,76.959054,Kamarhati,Manipur
+1464,Bains-Ratti Pharmacy,20.783873,84.80764,Bahraich,Uttar Pradesh
+1465,Kunda-Bhatia Pharmacy,29.238433,70.613868,Siwan,Jharkhand
+1466,"Kapur, Upadhyay and Balakrishnan Pharmacy",16.558203,89.676945,Erode,Arunachal Pradesh
+1467,Hans LLC Pharmacy,13.093562,71.832634,Ambala,Tamil Nadu
+1468,Deshpande Ltd Pharmacy,23.642825,96.173198,Saharanpur,Uttar Pradesh
+1469,Subramanian-Dhawan Pharmacy,23.394719,94.491122,Proddatur,Andhra Pradesh
+1470,"Ramaswamy, Bhardwaj and Karnik Pharmacy",32.083706,75.452132,Bidar,Madhya Pradesh
+1471,Mallick-Raj Pharmacy,31.916005,81.973587,Ratlam,Arunachal Pradesh
+1472,Ghose-Manda Pharmacy,31.388166,89.650221,Sonipat,Himachal Pradesh
+1473,"Madan, Rastogi and Sharaf Pharmacy",17.822742,71.339922,Amritsar,Meghalaya
+1474,Anne-Soman Pharmacy,35.923905,72.081953,Nanded,Himachal Pradesh
+1475,Dey PLC Pharmacy,36.028506,92.944077,Mango,Arunachal Pradesh
+1476,"Mammen, Loyal and Dewan Pharmacy",29.002285,96.418325,Ajmer,Assam
+1477,"Sehgal, Ratti and Vig Pharmacy",36.050823,91.333042,Thrissur,Goa
+1478,"Vasa, De and Virk Pharmacy",18.607476,90.929777,Bulandshahr,Odisha
+1479,"Kapur, Kapoor and Chaudhry Pharmacy",8.403641,83.560597,Chandigarh,Assam
+1480,"Bir, Bhatnagar and Koshy Pharmacy",21.188795,87.512023,Tezpur,Sikkim
+1481,"Cherian, Sheth and Setty Pharmacy",27.497883,84.952243,Mumbai,Madhya Pradesh
+1482,Sawhney Ltd Pharmacy,31.850102,95.268465,Junagadh,Telangana
+1483,Gola-Manda Pharmacy,11.142037,74.780835,Panvel,Tamil Nadu
+1484,"Balan, Chaudry and Thaker Pharmacy",8.725715,93.642811,Ahmednagar,Kerala
+1485,Aurora-Sachdev Pharmacy,24.280814,94.542421,Ghaziabad,Uttar Pradesh
+1486,"Dhillon, Balan and Chad Pharmacy",14.419649,69.833294,Singrauli,Karnataka
+1487,"Mammen, Rana and Dayal Pharmacy",31.891805,94.372242,Chandrapur,Chhattisgarh
+1488,Ganesan and Sons Pharmacy,16.763515,79.84058,Ramagundam,Uttarakhand
+1489,"Borra, Viswanathan and Toor Pharmacy",12.053533,95.441584,Kanpur,Sikkim
+1490,Ramanathan Ltd Pharmacy,16.826573,82.286114,Aurangabad,Assam
+1491,Rout PLC Pharmacy,10.818568,93.73052,Mehsana,Kerala
+1492,Karpe-Ahluwalia Pharmacy,11.934257,81.155669,Miryalaguda,Himachal Pradesh
+1493,"Saini, Manne and Banerjee Pharmacy",27.4441,89.551064,Tirupati,Arunachal Pradesh
+1494,Bhandari-Handa Pharmacy,35.433248,80.154676,Mangalore,Arunachal Pradesh
+1495,Bumb PLC Pharmacy,29.525801,72.481164,Bhalswa Jahangir Pur,Tamil Nadu
+1496,"Chawla, Hayre and Karnik Pharmacy",20.031651,70.871627,Jorhat,Goa
+1497,Sarin-Walia Pharmacy,22.191064,79.835361,Udupi,Rajasthan
+1498,Shenoy PLC Pharmacy,35.594124,68.948772,Durg,Kerala
+1499,"Tailor, Choudhary and Kade Pharmacy",18.745369,80.858109,Navi Mumbai,Goa
+1500,Chatterjee Group Pharmacy,35.5661,92.808056,Latur,Arunachal Pradesh
+1501,Sarkar-Date Pharmacy,10.881284,87.884728,Sambalpur,Telangana
+1502,"Upadhyay, Sankaran and Batra Pharmacy",23.78951,96.357433,Tiruchirappalli,Uttarakhand
+1503,"Walia, Thaman and Sundaram Pharmacy",18.401541,79.54605,Arrah,Karnataka
+1504,Sarna PLC Pharmacy,13.504448,71.542632,Lucknow,Madhya Pradesh
+1505,Khurana Group Pharmacy,32.592962,81.186804,Unnao,Gujarat
+1506,Talwar PLC Pharmacy,27.220293,86.60943,Bhind,Assam
+1507,"Sodhi, Sawhney and Biswas Pharmacy",25.317233,68.619366,Sikar,Bihar
+1508,Khatri-Bajwa Pharmacy,30.817043,75.063498,Guwahati,Gujarat
+1509,Dube-Kothari Pharmacy,11.651793,84.372761,Maheshtala,Punjab
+1510,Chaudhry Ltd Pharmacy,9.989694,90.189564,Silchar,Madhya Pradesh
+1511,Chad-Rajan Pharmacy,14.007564,74.262589,Dehradun,Arunachal Pradesh
+1512,"Roy, Balasubramanian and Kota Pharmacy",33.221167,77.528227,Erode,Uttar Pradesh
+1513,"Yadav, Basu and Sachdeva Pharmacy",12.279071,94.1154,Bhopal,Rajasthan
+1514,Bhavsar Group Pharmacy,8.082231,92.893778,Bhiwani,Arunachal Pradesh
+1515,Roy-Jain Pharmacy,12.195951,71.769772,Giridih,Uttar Pradesh
+1516,"Arora, Rege and Chawla Pharmacy",15.268972,73.060417,Vellore,Kerala
+1517,"Jani, Tak and Karnik Pharmacy",27.170672,68.747624,Kochi,Mizoram
+1518,Ravel-Bali Pharmacy,8.430949,90.909555,Gudivada,Madhya Pradesh
+1519,Ramakrishnan-Bhandari Pharmacy,14.900017,77.389372,Pune,West Bengal
+1520,"Varty, Tailor and Ramaswamy Pharmacy",13.05314,69.519572,Ambarnath,Himachal Pradesh
+1521,"Halder, Bala and Tella Pharmacy",29.509824,83.25648,Ajmer,Karnataka
+1522,"Mahal, Swamy and Andra Pharmacy",29.624293,81.811133,Agartala,Mizoram
+1523,"Borah, Khosla and Dara Pharmacy",30.562494,82.883901,Kurnool,Himachal Pradesh
+1524,Kaur-Gill Pharmacy,11.162566,82.611322,Jamnagar,West Bengal
+1525,Dhar-Hari Pharmacy,35.417054,69.257586,Morbi,Odisha
+1526,"Bhardwaj, Dewan and Bajaj Pharmacy",30.713583,93.142446,Mysore,Andhra Pradesh
+1527,Kari-Iyengar Pharmacy,23.122085,81.283233,Haridwar,Nagaland
+1528,"Chaudhry, Raval and Bhavsar Pharmacy",35.956759,69.763937,Guntur,Uttarakhand
+1529,Halder-Basu Pharmacy,21.890475,79.6469,Chinsurah,Goa
+1530,"Bali, Sodhi and Saraf Pharmacy",27.896827,82.217797,Kozhikode,Assam
+1531,"Mander, Bansal and Kakar Pharmacy",34.381324,70.131231,Suryapet,Arunachal Pradesh
+1532,"Kari, Chandra and Balakrishnan Pharmacy",10.342924,85.640625,Tumkur,Nagaland
+1533,Sura PLC Pharmacy,9.904785,75.975464,Gandhidham,Maharashtra
+1534,Shah Ltd Pharmacy,26.359225,83.902337,Chandrapur,Tamil Nadu
+1535,Subramaniam-Date Pharmacy,17.430378,96.844205,Kota,Chhattisgarh
+1536,Vora and Sons Pharmacy,23.386148,81.157747,Kochi,Uttar Pradesh
+1537,Sundaram PLC Pharmacy,25.557377,70.876175,Jorhat,Sikkim
+1538,Guha-Andra Pharmacy,28.351603,92.730989,Cuttack,Bihar
+1539,Sachdeva PLC Pharmacy,26.876583,90.299919,Hajipur,Gujarat
+1540,Ganesan-Mane Pharmacy,28.904358,74.235669,Deoghar,Uttarakhand
+1541,"Lanka, Sant and Kunda Pharmacy",21.095093,74.626314,Kakinada,Maharashtra
+1542,"Atwal, Kanda and Lad Pharmacy",17.829017,81.151468,Giridih,Kerala
+1543,Bera Group Pharmacy,20.0637,70.757489,Aurangabad,Madhya Pradesh
+1544,"Rajan, Sastry and Chatterjee Pharmacy",20.376156,87.288128,Mysore,Odisha
+1545,Amble-Sabharwal Pharmacy,18.85473,72.426529,Karimnagar,Odisha
+1546,"Rao, Vasa and Grover Pharmacy",34.766566,69.946866,Thrissur,Maharashtra
+1547,Kar-Kuruvilla Pharmacy,32.121385,70.703673,Gorakhpur,Rajasthan
+1548,Lalla-Sankaran Pharmacy,10.800369,89.425084,Vellore,Uttar Pradesh
+1549,Dasgupta-Sama Pharmacy,31.541309,84.134751,Jabalpur,Punjab
+1550,"Bhasin, Magar and Bajaj Pharmacy",25.007487,84.286006,Tadepalligudem,Maharashtra
+1551,Mann Group Pharmacy,17.559733,71.544707,Ongole,Rajasthan
+1552,Sagar PLC Pharmacy,18.254344,87.294875,Kochi,Sikkim
+1553,Yadav-Krishnamurthy Pharmacy,29.758243,93.174672,Mahbubnagar,Arunachal Pradesh
+1554,Wason Group Pharmacy,28.91076,96.08356,Firozabad,Karnataka
+1555,"Sama, Issac and Khosla Pharmacy",25.411893,78.197739,Thane,Nagaland
+1556,Roy-Bahri Pharmacy,24.759637,74.169425,Mehsana,Jharkhand
+1557,Jaggi Group Pharmacy,27.045353,74.503101,Jalgaon,Maharashtra
+1558,"Kant, Vyas and Goda Pharmacy",11.138333,92.515829,Gopalpur,Odisha
+1559,Bala-Mallick Pharmacy,18.65927,90.115563,Gangtok,Tamil Nadu
+1560,Raja-Walia Pharmacy,24.6489,91.40942,Tadepalligudem,Uttarakhand
+1561,Kata Inc Pharmacy,32.5095,96.261851,Motihari,Arunachal Pradesh
+1562,"Bora, Kothari and Solanki Pharmacy",31.734379,85.793625,Srinagar,Andhra Pradesh
+1563,Dutt-Bajwa Pharmacy,26.638276,68.761361,Malegaon,Sikkim
+1564,Sundaram PLC Pharmacy,34.943444,92.054363,Phusro,Nagaland
+1565,Khalsa LLC Pharmacy,15.755984,73.232066,Muzaffarnagar,Himachal Pradesh
+1566,"Mann, Bhavsar and Sachdeva Pharmacy",28.378264,76.960556,Gandhidham,Madhya Pradesh
+1567,Kothari-Walla Pharmacy,17.854915,68.177068,Ongole,Tamil Nadu
+1568,Shroff-Chanda Pharmacy,33.226018,84.423312,Tezpur,Arunachal Pradesh
+1569,"Dar, Badal and Buch Pharmacy",19.622746,72.114365,Alappuzha,West Bengal
+1570,Kumar-Deshpande Pharmacy,26.361988,68.889056,Moradabad,Manipur
+1571,Dewan-Verma Pharmacy,29.637241,74.238854,Thanjavur,Andhra Pradesh
+1572,Borah Group Pharmacy,20.175142,77.885983,Unnao,Mizoram
+1573,"Varty, Dar and Sachdeva Pharmacy",18.73154,88.926283,Nanded,Bihar
+1574,Virk-Bal Pharmacy,30.528233,84.460213,Bally,Uttarakhand
+1575,"Kala, Boase and Kant Pharmacy",10.463754,69.525656,Gopalpur,Bihar
+1576,Zacharia-Lala Pharmacy,12.564887,85.917307,Jaunpur,West Bengal
+1577,"Wali, Bhatnagar and Choudhury Pharmacy",27.545093,75.890982,Sagar,Andhra Pradesh
+1578,Suresh-Lata Pharmacy,27.196222,82.084189,Yamunanagar,Himachal Pradesh
+1579,"Butala, Sharaf and Jha Pharmacy",20.819281,75.921838,Secunderabad,Maharashtra
+1580,"Suresh, Varty and Dara Pharmacy",29.893351,71.300708,Davanagere,Assam
+1581,Wadhwa Group Pharmacy,20.467495,76.214148,Sonipat,Rajasthan
+1582,"Mahajan, Grewal and Ratta Pharmacy",27.676101,82.11235,Navi Mumbai,Jharkhand
+1583,Amble-Thaman Pharmacy,27.346844,69.317104,Satna,Haryana
+1584,Dutta Group Pharmacy,19.462638,85.380424,Sirsa,Meghalaya
+1585,"Chaudhari, Thakkar and Ratta Pharmacy",8.222925,76.741161,Dindigul,Sikkim
+1586,Sha-Gandhi Pharmacy,14.125785,71.979809,Muzaffarpur,Haryana
+1587,"Sharma, Kuruvilla and Dube Pharmacy",15.410066,77.515548,Anand,Telangana
+1588,"Bajwa, Cherian and Bera Pharmacy",8.224167,89.66341,Raipur,Gujarat
+1589,Rana-Thaker Pharmacy,13.095149,79.026016,Nagaon,Tripura
+1590,"Chaudhuri, Guha and Tak Pharmacy",28.406467,82.507608,Agra,Rajasthan
+1591,Jani-Talwar Pharmacy,32.167272,91.379805,Bijapur,Karnataka
+1592,Sangha-Deshpande Pharmacy,10.090189,92.991166,Thanjavur,Assam
+1593,Kuruvilla Inc Pharmacy,9.226766,68.543505,Mathura,Mizoram
+1594,"Buch, Sangha and Srivastava Pharmacy",34.713711,93.00119,Sonipat,Nagaland
+1595,Setty Ltd Pharmacy,24.697016,84.628591,Madurai,Rajasthan
+1596,Ratti LLC Pharmacy,28.57547,80.113125,Jalna,Goa
+1597,Choudhary-Dass Pharmacy,11.340028,68.60484,New Delhi,Arunachal Pradesh
+1598,Andra LLC Pharmacy,17.418277,91.238342,Bhiwandi,Andhra Pradesh
+1599,Mahal-Grewal Pharmacy,25.925633,92.128751,Bardhaman,Tamil Nadu
+1600,Kanda Group Pharmacy,34.673323,70.555767,Bhiwani,Andhra Pradesh
+1601,"Srinivasan, Khare and Chand Pharmacy",32.490046,75.056178,Giridih,Karnataka
+1602,"Batta, Chatterjee and Dyal Pharmacy",25.077267,83.194914,Kanpur,Andhra Pradesh
+1603,"Dugal, Loke and Toor Pharmacy",19.477234,76.997962,Panvel,Uttar Pradesh
+1604,"Sankar, Rege and Mann Pharmacy",17.845885,77.65899,Visakhapatnam,Himachal Pradesh
+1605,Ramesh Ltd Pharmacy,12.875849,82.804015,Kalyan-Dombivli,Tamil Nadu
+1606,"Tripathi, Kalita and Chacko Pharmacy",11.306773,82.78861,Nangloi Jat,Jharkhand
+1607,"Dara, Balakrishnan and Soman Pharmacy",34.271759,78.131883,Hazaribagh,Odisha
+1608,"Gera, Arya and Deshpande Pharmacy",29.093994,91.749509,Bhind,Kerala
+1609,Dewan-Choudhry Pharmacy,31.636073,74.851797,Eluru,Meghalaya
+1610,"Kale, Mallick and Choudhury Pharmacy",12.246882,73.720882,Patiala,Assam
+1611,Bedi Group Pharmacy,25.469571,90.046244,Jabalpur,Chhattisgarh
+1612,Ben-Gill Pharmacy,27.009761,73.137238,Nangloi Jat,Assam
+1613,"Contractor, Tripathi and Kurian Pharmacy",30.412595,82.329394,Khandwa,Himachal Pradesh
+1614,"Mahajan, Vig and Ahluwalia Pharmacy",29.878929,90.036437,Tirupati,Assam
+1615,Iyer Inc Pharmacy,21.018252,94.800473,Aligarh,Tripura
+1616,Rama PLC Pharmacy,24.370262,86.423651,Ambattur,Punjab
+1617,Kashyap PLC Pharmacy,26.111132,93.063159,Serampore,Uttar Pradesh
+1618,"Kumar, Kunda and Warrior Pharmacy",26.189305,72.377765,Sagar,Nagaland
+1619,"Tandon, Walla and Tella Pharmacy",9.980301,80.824034,Vellore,Chhattisgarh
+1620,"Behl, Lad and Toor Pharmacy",16.781793,75.965536,Ratlam,Maharashtra
+1621,"Baria, Reddy and Sama Pharmacy",9.628991,82.71277,Delhi,Manipur
+1622,Rastogi LLC Pharmacy,17.001828,81.105502,Patiala,Chhattisgarh
+1623,"Raman, Batra and Tara Pharmacy",9.649811,92.119202,Tinsukia,Sikkim
+1624,"Gola, Sarma and Chauhan Pharmacy",10.225199,93.063251,Tadepalligudem,Chhattisgarh
+1625,Rege-Grover Pharmacy,32.803508,85.835243,Hapur,Bihar
+1626,Vora-Kadakia Pharmacy,22.704967,81.418638,Arrah,Manipur
+1627,Dara PLC Pharmacy,24.075175,90.962716,Surendranagar Dudhrej,Telangana
+1628,Bhakta-Dhawan Pharmacy,33.980426,81.042277,Nagercoil,Uttarakhand
+1629,Goel-Bir Pharmacy,31.484662,86.903286,Allahabad,Uttarakhand
+1630,"Deo, Ramanathan and Doctor Pharmacy",17.324276,81.793242,Raebareli,Manipur
+1631,Ratta-Agrawal Pharmacy,12.374971,69.794337,Bhalswa Jahangir Pur,Andhra Pradesh
+1632,Dua-Venkataraman Pharmacy,11.001554,94.074678,Sonipat,West Bengal
+1633,Sarna Inc Pharmacy,17.959695,88.715151,Mangalore,Andhra Pradesh
+1634,Khare Inc Pharmacy,22.631921,73.004208,Mathura,Odisha
+1635,"Joshi, Das and Buch Pharmacy",15.184568,80.69499,Eluru,Mizoram
+1636,Varty Group Pharmacy,20.743232,83.159693,Bettiah,Gujarat
+1637,"Sood, D’Alia and Tripathi Pharmacy",12.60364,78.812707,Shimoga,Sikkim
+1638,Kapadia Inc Pharmacy,16.203914,79.854313,Chennai,Sikkim
+1639,"Das, Mallick and Bhatia Pharmacy",17.812647,85.33869,Chandrapur,Telangana
+1640,Goyal-Varughese Pharmacy,30.887581,86.771855,Korba,Andhra Pradesh
+1641,"Choudhury, Sethi and Kade Pharmacy",9.911444,70.740672,Agartala,Arunachal Pradesh
+1642,"Sachdeva, Magar and Sabharwal Pharmacy",27.673001,76.240262,Deoghar,Himachal Pradesh
+1643,Kumar-Edwin Pharmacy,28.988276,87.040359,Malda,Andhra Pradesh
+1644,"Dyal, Saraf and Gole Pharmacy",34.283938,93.32511,Pudukkottai,Chhattisgarh
+1645,"Saraf, Kunda and Yohannan Pharmacy",17.667499,84.899446,Kolkata,Meghalaya
+1646,"Mann, Bail and Gade Pharmacy",12.101423,78.144803,Narasaraopet,Odisha
+1647,Kapoor-Walla Pharmacy,36.063199,88.255919,Vadodara,Meghalaya
+1648,Bumb-Singhal Pharmacy,19.366782,85.256196,Arrah,Chhattisgarh
+1649,Bedi Inc Pharmacy,35.202064,76.977875,Alwar,Chhattisgarh
+1650,Bhavsar PLC Pharmacy,18.9237,90.958197,Thrissur,Tripura
+1651,Dubey Inc Pharmacy,31.582359,87.433376,Rourkela,Mizoram
+1652,"Bahl, Deol and Badami Pharmacy",32.03981,89.424465,Thane,Odisha
+1653,Tandon PLC Pharmacy,27.877019,83.265407,Kulti,Tamil Nadu
+1654,Sastry LLC Pharmacy,26.73472,80.278785,Saharsa,Himachal Pradesh
+1655,Jhaveri LLC Pharmacy,18.493015,78.515332,Nizamabad,Punjab
+1656,Gopal-Chahal Pharmacy,13.227625,74.211587,Katihar,Karnataka
+1657,"Rana, Divan and Sibal Pharmacy",35.48238,82.101857,Bhimavaram,Jharkhand
+1658,Bahri Group Pharmacy,14.569748,71.989395,Rewa,Andhra Pradesh
+1659,Soman LLC Pharmacy,10.237787,92.488423,Pimpri-Chinchwad,Tripura
+1660,Garde Inc Pharmacy,10.933082,90.355367,Gwalior,Assam
+1661,Dey-Mahal Pharmacy,32.218475,93.626783,Cuttack,Kerala
+1662,Ratti-Chander Pharmacy,9.094677,77.766167,Akola,Assam
+1663,"Dave, Krishnamurthy and Wali Pharmacy",30.222921,71.800422,Farrukhabad,Tamil Nadu
+1664,Shukla-Datta Pharmacy,18.924876,72.705169,Eluru,Arunachal Pradesh
+1665,Varma Inc Pharmacy,32.109007,90.361837,Panihati,Odisha
+1666,"Barad, Konda and Garg Pharmacy",31.462268,72.800636,Saharsa,Haryana
+1667,Dhingra-Suri Pharmacy,20.692529,79.9149,Tirunelveli,Kerala
+1668,Kant-Apte Pharmacy,27.614525,74.888376,Katni,Assam
+1669,Salvi-Bakshi Pharmacy,20.881763,76.26291,Ichalkaranji,Manipur
+1670,Bhalla LLC Pharmacy,29.707559,81.018911,South Dumdum,Tamil Nadu
+1671,"Kothari, Toor and Dhar Pharmacy",23.486323,76.974569,Secunderabad,Himachal Pradesh
+1672,Varkey Ltd Pharmacy,31.450092,81.601453,Singrauli,Nagaland
+1673,Rout-Goel Pharmacy,32.218288,78.667388,Varanasi,Sikkim
+1674,Sem-Thaman Pharmacy,35.466775,96.548754,Raiganj,Rajasthan
+1675,Raja and Sons Pharmacy,21.388719,76.17138,Khammam,Uttar Pradesh
+1676,Manne and Sons Pharmacy,19.074301,83.296334,Bikaner,Jharkhand
+1677,Koshy-Srivastava Pharmacy,36.021776,91.689846,Kollam,Himachal Pradesh
+1678,Dubey-Kothari Pharmacy,31.236518,72.013558,Korba,Arunachal Pradesh
+1679,Madan-Bains Pharmacy,15.250093,86.594192,Ambarnath,Goa
+1680,Kapadia-Agrawal Pharmacy,33.349391,84.081682,Tenali,Chhattisgarh
+1681,"Gala, Kale and Borah Pharmacy",10.975102,92.530876,Maheshtala,Madhya Pradesh
+1682,Kibe Group Pharmacy,32.683815,76.266827,Meerut,Tripura
+1683,"Sundaram, Varughese and Sachdeva Pharmacy",30.130388,75.910948,Asansol,Gujarat
+1684,"Sridhar, Loyal and Swamy Pharmacy",34.25388,72.273111,Arrah,Uttarakhand
+1685,"Shetty, Cheema and Ravel Pharmacy",20.686704,95.445985,Bangalore,Goa
+1686,Lal Group Pharmacy,14.439102,81.082712,Nellore,Goa
+1687,Gill-Cheema Pharmacy,18.137967,68.773436,Raurkela Industrial Township,Uttar Pradesh
+1688,Gour Inc Pharmacy,9.54445,82.558206,Bharatpur,Telangana
+1689,Swamy PLC Pharmacy,14.837564,96.841235,Kottayam,Karnataka
+1690,Srinivasan-Jayaraman Pharmacy,18.872468,68.817439,Bikaner,Madhya Pradesh
+1691,Shankar-Tak Pharmacy,34.993951,92.336112,Chandrapur,Kerala
+1692,"Bansal, Shere and Talwar Pharmacy",26.84886,90.950038,Guntakal,Bihar
+1693,Sodhi-Varkey Pharmacy,11.990388,76.319503,Ballia,Tamil Nadu
+1694,Kara-Dara Pharmacy,32.063086,88.186088,Rohtak,West Bengal
+1695,"Bedi, Char and Mandal Pharmacy",12.024988,88.460549,Kottayam,Assam
+1696,Yogi and Sons Pharmacy,21.009443,68.152285,Ongole,Karnataka
+1697,Chopra-Ramaswamy Pharmacy,10.297547,75.421794,Farrukhabad,Rajasthan
+1698,Sura-Chandran Pharmacy,32.21393,83.915323,Jamshedpur,Himachal Pradesh
+1699,"Bir, Devi and Shere Pharmacy",29.089809,83.305374,Raebareli,Goa
+1700,Kari Ltd Pharmacy,11.224419,76.354946,Saharanpur,Meghalaya
+1701,"Cheema, Sekhon and Gera Pharmacy",16.733385,69.384734,Jhansi,Mizoram
+1702,Shan-Loke Pharmacy,20.174941,91.023074,Amroha,Manipur
+1703,Chana-Sarin Pharmacy,21.256295,71.214879,Amritsar,Punjab
+1704,Bath and Sons Pharmacy,34.24926,85.305432,Bidar,Sikkim
+1705,Sami Group Pharmacy,8.476625,82.945896,Patna,Tamil Nadu
+1706,Bhatti-Suri Pharmacy,15.016206,72.163728,Ludhiana,Jharkhand
+1707,"Divan, Krishnan and Randhawa Pharmacy",20.447928,85.829478,Howrah,Assam
+1708,Sastry LLC Pharmacy,14.976363,80.08046,Jaipur,Madhya Pradesh
+1709,Deshmukh PLC Pharmacy,27.266768,70.482805,Berhampur,Rajasthan
+1710,Kala-Kala Pharmacy,36.26498,69.9627,Jamshedpur,Rajasthan
+1711,Lalla-Walia Pharmacy,23.255724,82.712503,Kishanganj,Rajasthan
+1712,Balay-Rao Pharmacy,36.661613,84.070407,Kirari Suleman Nagar,Maharashtra
+1713,"Babu, Mahajan and Batta Pharmacy",19.323158,81.633917,Ambattur,Mizoram
+1714,Som-Subramanian Pharmacy,26.434453,96.450143,Kozhikode,Telangana
+1715,"Reddy, Swaminathan and Gupta Pharmacy",15.355858,68.471025,Haridwar,Arunachal Pradesh
+1716,Hora-Chacko Pharmacy,30.86708,77.999272,Orai,Bihar
+1717,"Tara, Ram and Ram Pharmacy",29.25529,86.219452,Avadi,Haryana
+1718,"Goyal, Grewal and Aggarwal Pharmacy",30.37354,89.320423,Alappuzha,West Bengal
+1719,"Ahluwalia, Bose and Kulkarni Pharmacy",17.64304,69.285735,Hindupur,Tamil Nadu
+1720,Bose-Bandi Pharmacy,23.834399,91.591757,Nagpur,Manipur
+1721,Ahluwalia-Garg Pharmacy,13.077585,90.595135,Patiala,Himachal Pradesh
+1722,"Sama, Bhagat and Bains Pharmacy",21.474064,88.166288,Delhi,Rajasthan
+1723,Chakrabarti-Magar Pharmacy,26.32034,91.533433,Purnia,Mizoram
+1724,Trivedi-Hora Pharmacy,9.829916,90.509522,Dewas,Nagaland
+1725,"Chanda, Subramaniam and Sekhon Pharmacy",21.272708,76.509835,Chapra,Jharkhand
+1726,Tank Ltd Pharmacy,9.270382,73.784625,Indore,Tamil Nadu
+1727,"Goel, Kaul and Gola Pharmacy",9.215272,95.067758,Bongaigaon,Tripura
+1728,Vala PLC Pharmacy,22.946124,96.684558,Hubli–Dharwad,Karnataka
+1729,"Madan, Bandi and Babu Pharmacy",23.74789,75.346099,Katni,Bihar
+1730,"Mangal, Sarin and Sarkar Pharmacy",29.845437,73.541999,Latur,Arunachal Pradesh
+1731,Bhasin-Choudhry Pharmacy,18.352251,90.644405,Baranagar,Uttar Pradesh
+1732,"Grewal, Srinivas and Choudhary Pharmacy",33.10815,77.625816,Buxar,Manipur
+1733,Doshi-Walia Pharmacy,11.609775,78.672556,Jaipur,Nagaland
+1734,Arya Ltd Pharmacy,33.795109,89.555923,Guntur,Meghalaya
+1735,"Mandal, Kumar and Kamdar Pharmacy",33.944487,79.212698,Nagercoil,Jharkhand
+1736,"Bandi, Chahal and Gour Pharmacy",36.237984,82.389894,Asansol,Goa
+1737,Rattan Group Pharmacy,22.428178,94.805004,Purnia,Mizoram
+1738,"Bhandari, Hayer and Walia Pharmacy",23.059,91.233295,Bongaigaon,Goa
+1739,Rout Group Pharmacy,29.085358,70.288883,Gulbarga,Nagaland
+1740,Shukla Group Pharmacy,25.471146,91.847897,Kanpur,Chhattisgarh
+1741,Karpe Ltd Pharmacy,23.818758,77.315131,Kakinada,Rajasthan
+1742,"Sheth, Sampath and Mangal Pharmacy",10.321998,87.166657,Suryapet,Sikkim
+1743,Bhandari Inc Pharmacy,16.88838,85.476027,Gorakhpur,Nagaland
+1744,"Barman, Magar and Thakkar Pharmacy",20.357366,88.003179,Ludhiana,Tripura
+1745,"Baral, Rao and Kanda Pharmacy",18.194863,69.2283,Thiruvananthapuram,West Bengal
+1746,Date Ltd Pharmacy,33.231078,78.22422,Junagadh,Andhra Pradesh
+1747,Goyal-Majumdar Pharmacy,36.946367,75.962105,Kadapa,Punjab
+1748,Kala-Gour Pharmacy,36.420791,95.489227,Cuttack,Kerala
+1749,Batra Ltd Pharmacy,10.176194,86.487864,Haridwar,Rajasthan
+1750,"Loke, Shetty and Suresh Pharmacy",18.536023,91.231783,Gudivada,Madhya Pradesh
+1751,"Kapur, Lad and Sharma Pharmacy",27.702908,95.630892,Bellary,Goa
+1752,Borra-Buch Pharmacy,12.140605,85.619614,Etawah,Mizoram
+1753,Kaur and Sons Pharmacy,30.658047,69.00917,Bahraich,Telangana
+1754,Apte-Tripathi Pharmacy,9.949768,90.576946,Faridabad,Telangana
+1755,"Talwar, Samra and Anand Pharmacy",18.623526,79.102778,Giridih,Karnataka
+1756,"Raja, Chatterjee and Desai Pharmacy",24.450095,85.54775,Raurkela Industrial Township,Nagaland
+1757,Das-Goel Pharmacy,27.6928,95.515882,Saharanpur,Haryana
+1758,Barman LLC Pharmacy,18.788388,90.12945,Belgaum,Telangana
+1759,"Iyengar, Koshy and Bath Pharmacy",24.643732,83.354337,Indore,Tamil Nadu
+1760,Mangal-Lata Pharmacy,19.542987,86.837261,Ghaziabad,Telangana
+1761,Kar Inc Pharmacy,15.238738,71.29001,Khandwa,Telangana
+1762,"Mann, Walla and Seth Pharmacy",29.334571,82.472275,Delhi,Andhra Pradesh
+1763,Wason Ltd Pharmacy,19.222634,84.288509,Rajahmundry,Assam
+1764,"Kaur, Goda and Srinivas Pharmacy",15.591524,75.548403,Morena,Uttar Pradesh
+1765,Walla LLC Pharmacy,20.94192,96.894588,Anantapuram,Jharkhand
+1766,Kari-Lad Pharmacy,16.281729,94.577888,Patiala,Haryana
+1767,"Ramaswamy, Bath and Dewan Pharmacy",22.244806,71.556485,Karnal,Rajasthan
+1768,Sundaram Ltd Pharmacy,32.731962,81.109238,Khandwa,Telangana
+1769,Tailor Ltd Pharmacy,34.061692,80.908225,Proddatur,Sikkim
+1770,Tripathi and Sons Pharmacy,10.545931,87.775949,Nashik,Haryana
+1771,Walla LLC Pharmacy,32.520115,77.268045,Kochi,Nagaland
+1772,Lall-Bansal Pharmacy,18.075334,69.883233,Bhopal,Gujarat
+1773,Kurian Inc Pharmacy,23.722969,93.848619,Jalgaon,West Bengal
+1774,Sama-Deshmukh Pharmacy,32.689499,88.642464,Bhubaneswar,Uttar Pradesh
+1775,Malhotra and Sons Pharmacy,34.892409,86.493301,Kolkata,Mizoram
+1776,"Seth, Banik and Arora Pharmacy",31.017195,82.753917,Korba,Karnataka
+1777,Uppal-Sehgal Pharmacy,11.519511,73.828431,Jalgaon,Meghalaya
+1778,Rattan PLC Pharmacy,12.027429,90.920819,Pimpri-Chinchwad,Uttar Pradesh
+1779,Edwin and Sons Pharmacy,8.762237,84.066622,Bhilwara,Tamil Nadu
+1780,Sastry Ltd Pharmacy,18.698424,91.30619,Patiala,Bihar
+1781,Ganguly and Sons Pharmacy,23.997761,85.746503,Mau,Gujarat
+1782,Sankaran-Batta Pharmacy,10.500249,76.969431,Hajipur,Madhya Pradesh
+1783,Mani-Sule Pharmacy,36.988256,88.84722,Motihari,Uttar Pradesh
+1784,Seth and Sons Pharmacy,23.245174,90.305772,Shivpuri,West Bengal
+1785,Randhawa LLC Pharmacy,31.876843,70.138771,Mathura,Mizoram
+1786,"Bahri, Dar and Khurana Pharmacy",36.199012,86.627819,Ujjain,Sikkim
+1787,Saini Group Pharmacy,21.04926,87.723161,Bidar,Odisha
+1788,"Bains, Grover and Khalsa Pharmacy",17.990929,93.460844,Buxar,Punjab
+1789,"Chaudhuri, Mallick and Doshi Pharmacy",30.627625,86.554024,Bihar Sharif,Goa
+1790,"Cherian, Bumb and Basu Pharmacy",13.276931,96.021674,Kamarhati,Madhya Pradesh
+1791,Choudhry Group Pharmacy,20.54593,94.410656,Jalandhar,Manipur
+1792,Sant PLC Pharmacy,9.606973,71.600672,Buxar,Gujarat
+1793,"Bhakta, Ahluwalia and Kapadia Pharmacy",12.437449,72.775055,Alwar,Assam
+1794,Chauhan-Goel Pharmacy,17.357162,88.570632,Sirsa,Madhya Pradesh
+1795,Swaminathan-Ratti Pharmacy,18.034669,95.286218,Vadodara,Punjab
+1796,"Sengupta, Doshi and Kurian Pharmacy",33.952852,92.532077,Sultan Pur Majra,Sikkim
+1797,Chand and Sons Pharmacy,15.267554,86.416656,Darbhanga,Tamil Nadu
+1798,Mall-Sabharwal Pharmacy,23.974401,71.629939,Tiruvottiyur,West Bengal
+1799,Sekhon-Borah Pharmacy,16.781914,83.470863,Mehsana,Jharkhand
+1800,Chaudhari Group Pharmacy,22.574621,72.890441,Hubli–Dharwad,Goa
+1801,Ramakrishnan Inc Pharmacy,35.306603,72.471634,Mathura,Bihar
+1802,Chaudhari-Datta Pharmacy,27.103253,88.89835,Pudukkottai,Uttarakhand
+1803,Rajan-Ramesh Pharmacy,25.549028,92.43337,Bareilly,Himachal Pradesh
+1804,Sankar LLC Pharmacy,24.344923,91.931852,Avadi,Arunachal Pradesh
+1805,Keer PLC Pharmacy,8.822831,69.318392,New Delhi,Punjab
+1806,"Doshi, Agrawal and Dhingra Pharmacy",26.602158,84.726366,Durgapur,Odisha
+1807,Atwal-Hayre Pharmacy,26.882769,90.241811,Malegaon,Goa
+1808,Chaudry Group Pharmacy,20.081017,86.530745,Khandwa,Telangana
+1809,"Boase, Bhargava and Kanda Pharmacy",22.443104,86.187756,Shimoga,Goa
+1810,"Iyer, Dave and Anand Pharmacy",16.400478,95.742855,Mehsana,Bihar
+1811,"Shetty, Thakur and Karpe Pharmacy",22.0054,91.335956,Haridwar,Tripura
+1812,Sachar-Contractor Pharmacy,27.864734,76.625582,Aurangabad,Punjab
+1813,Gour Inc Pharmacy,10.116218,69.737478,Junagadh,Tripura
+1814,Bakshi and Sons Pharmacy,20.748559,82.043283,Rourkela,Tamil Nadu
+1815,Hayer PLC Pharmacy,13.916667,85.593148,Navi Mumbai,Assam
+1816,Kamdar-Shenoy Pharmacy,17.064892,88.832524,Chinsurah,West Bengal
+1817,Bandi Ltd Pharmacy,29.291793,92.962544,Tiruchirappalli,Maharashtra
+1818,"Ben, Bhasin and Dube Pharmacy",36.28585,71.792218,Aurangabad,Sikkim
+1819,Khatri Ltd Pharmacy,18.745666,84.287885,Shimla,Punjab
+1820,"Ghosh, Bora and Sood Pharmacy",17.254361,81.527704,Howrah,Mizoram
+1821,Balakrishnan PLC Pharmacy,15.756679,75.189648,Guntur,Punjab
+1822,"Koshy, Doshi and Ravel Pharmacy",10.807538,76.416148,Nagpur,Madhya Pradesh
+1823,Shah-Balasubramanian Pharmacy,19.140345,85.845946,Howrah,Karnataka
+1824,"Dixit, Ahuja and Rout Pharmacy",15.199838,93.093918,Pimpri-Chinchwad,Tripura
+1825,"Thakur, Doctor and Jain Pharmacy",12.63129,77.495639,Guntur,Gujarat
+1826,Gola-Kibe Pharmacy,24.752924,77.068733,Bahraich,Arunachal Pradesh
+1827,"Shenoy, Sarin and Chacko Pharmacy",30.13052,82.449701,Bhopal,Sikkim
+1828,"Swamy, Venkatesh and Loke Pharmacy",22.92702,82.464032,Motihari,Andhra Pradesh
+1829,"Sekhon, Singhal and Sekhon Pharmacy",16.947674,68.672113,Pali,West Bengal
+1830,Bahl-Goswami Pharmacy,35.411751,82.657889,Jamshedpur,Sikkim
+1831,Keer-Hora Pharmacy,36.033912,74.239188,Jalandhar,Himachal Pradesh
+1832,Manda Inc Pharmacy,18.233958,69.465672,Rohtak,Uttarakhand
+1833,Tara-Subramaniam Pharmacy,22.351932,93.587845,Jabalpur,Assam
+1834,Sarma-Balan Pharmacy,26.973541,81.647019,Mau,Andhra Pradesh
+1835,"Varghese, Sood and Dhillon Pharmacy",23.564032,92.567999,Bally,Karnataka
+1836,"Rout, Kari and Gaba Pharmacy",20.496905,93.591216,Mirzapur,Uttar Pradesh
+1837,Chauhan-Choudhury Pharmacy,29.097734,90.151846,Narasaraopet,Mizoram
+1838,"Garg, Taneja and Bahri Pharmacy",18.612183,79.616867,Ambala,Nagaland
+1839,Korpal-Hans Pharmacy,24.538168,73.645004,Etawah,Madhya Pradesh
+1840,Bhalla Inc Pharmacy,24.043465,70.132421,Thrissur,Maharashtra
+1841,Chopra Ltd Pharmacy,22.62341,90.167719,Kirari Suleman Nagar,Sikkim
+1842,Bandi-Halder Pharmacy,16.1119,96.68363,Bhubaneswar,Uttar Pradesh
+1843,"Subramanian, Sabharwal and Borah Pharmacy",27.731561,71.44552,Tiruppur,Mizoram
+1844,Karan Inc Pharmacy,36.277402,79.423208,Kishanganj,Himachal Pradesh
+1845,Suresh Ltd Pharmacy,31.05202,77.833474,Korba,Nagaland
+1846,Mannan LLC Pharmacy,35.229508,89.89399,Ahmednagar,Karnataka
+1847,"Sabharwal, Mand and Bhalla Pharmacy",13.772679,82.764553,Jalandhar,Karnataka
+1848,Ratti-Bali Pharmacy,22.502259,69.313797,Delhi,Karnataka
+1849,Sarin-Kapoor Pharmacy,11.974055,77.65818,Mirzapur,Tripura
+1850,Desai-Dhaliwal Pharmacy,21.73858,81.252668,Hosur,Kerala
+1851,"Sharma, Subramanian and Sunder Pharmacy",25.581555,82.949666,Rampur,Andhra Pradesh
+1852,Mangat PLC Pharmacy,17.51101,85.778976,Kumbakonam,Manipur
+1853,Bath-Bera Pharmacy,12.712559,96.727856,Dewas,Karnataka
+1854,Thaman-Sahota Pharmacy,29.440261,76.677796,Hubli–Dharwad,Maharashtra
+1855,Subramanian-Rajagopal Pharmacy,17.75483,92.020392,Rampur,Uttarakhand
+1856,Dhar Inc Pharmacy,23.437855,88.553454,Ahmednagar,Bihar
+1857,Dube PLC Pharmacy,16.693926,91.656716,Katihar,Maharashtra
+1858,Mane Ltd Pharmacy,18.682376,87.540385,Panihati,Tamil Nadu
+1859,Dass-Swaminathan Pharmacy,36.417043,84.927362,Agra,Karnataka
+1860,Barman-Sinha Pharmacy,31.10589,89.034402,Raipur,Karnataka
+1861,"Seth, Sarma and Kar Pharmacy",27.953266,68.772767,Belgaum,Meghalaya
+1862,"Shroff, Sachdeva and Singhal Pharmacy",21.763116,96.04505,Hosur,Himachal Pradesh
+1863,Sem and Sons Pharmacy,30.704216,90.508699,Jalandhar,Punjab
+1864,Varghese-Uppal Pharmacy,24.751397,88.920603,Guwahati,Andhra Pradesh
+1865,Sem Inc Pharmacy,24.922175,72.94485,Serampore,Arunachal Pradesh
+1866,Brahmbhatt Ltd Pharmacy,26.241732,85.972338,Amaravati,Kerala
+1867,"Kumer, Bhat and Kunda Pharmacy",32.393847,72.285496,Madanapalle,Andhra Pradesh
+1868,"Hora, Dass and Khurana Pharmacy",27.74108,68.915545,Ahmedabad,Himachal Pradesh
+1869,"Gopal, Bakshi and Bali Pharmacy",35.49795,71.18697,Berhampore,Goa
+1870,Deol-Butala Pharmacy,8.549184,77.097082,Dewas,Tamil Nadu
+1871,Kaul PLC Pharmacy,12.391506,88.024508,Phusro,Kerala
+1872,"Ben, Raval and Chadha Pharmacy",19.900945,90.474197,Dibrugarh,Goa
+1873,"Khare, Chhabra and Dugar Pharmacy",34.695108,93.311714,Guntakal,Madhya Pradesh
+1874,Setty Ltd Pharmacy,29.339281,69.806157,Haridwar,Bihar
+1875,Thakkar PLC Pharmacy,12.004392,74.012909,Maheshtala,Andhra Pradesh
+1876,Bawa Inc Pharmacy,17.426436,87.204577,Mumbai,Andhra Pradesh
+1877,"Seshadri, Dash and Kapoor Pharmacy",23.238837,77.098825,Muzaffarnagar,Uttarakhand
+1878,"Samra, Bhardwaj and Bains Pharmacy",13.02229,94.451601,Hapur,Nagaland
+1879,Mand-Aurora Pharmacy,17.927484,78.274323,Agra,Punjab
+1880,Lata PLC Pharmacy,30.387704,88.906812,Vasai-Virar,Tamil Nadu
+1881,Barman-Ravel Pharmacy,26.655964,88.106086,Aligarh,Telangana
+1882,Gopal-Lata Pharmacy,25.692221,73.575661,Pimpri-Chinchwad,Tamil Nadu
+1883,Bobal PLC Pharmacy,15.149055,84.184513,Shimla,Punjab
+1884,"Dayal, Dugar and Ghosh Pharmacy",14.521144,96.214408,Mehsana,Arunachal Pradesh
+1885,Singh-Kari Pharmacy,16.630822,76.38112,Pondicherry,Jharkhand
+1886,"Shankar, Kibe and Keer Pharmacy",14.011056,88.44466,Moradabad,Telangana
+1887,Malhotra LLC Pharmacy,17.194182,78.115292,Vellore,Uttar Pradesh
+1888,Thaman-Buch Pharmacy,35.077311,91.066755,Guna,Haryana
+1889,Srinivas and Sons Pharmacy,15.930269,71.534349,Sangli-Miraj & Kupwad,Odisha
+1890,Devan Inc Pharmacy,27.622045,79.011131,Amravati,Kerala
+1891,Ben-Gera Pharmacy,36.424656,91.732946,Dharmavaram,Manipur
+1892,Raman-Krishnamurthy Pharmacy,35.683657,91.333859,Karimnagar,Uttar Pradesh
+1893,"Boase, Bir and Varughese Pharmacy",16.423127,76.34128,Ramgarh,Maharashtra
+1894,"Badami, Zacharia and Bobal Pharmacy",28.710097,78.044542,Anantapur,Sikkim
+1895,Vyas-Ghosh Pharmacy,20.828907,75.436875,Hapur,Chhattisgarh
+1896,Sibal-Bhargava Pharmacy,21.893299,73.859972,Mehsana,Himachal Pradesh
+1897,Kalla-Char Pharmacy,23.61876,95.057694,Bulandshahr,Rajasthan
+1898,"Kapoor, Mahal and Sha Pharmacy",28.188968,71.980916,Guna,Uttar Pradesh
+1899,Chowdhury-Char Pharmacy,25.854634,85.018084,Korba,Goa
+1900,"Kumar, Andra and Barad Pharmacy",15.031283,87.425185,Pimpri-Chinchwad,Arunachal Pradesh
+1901,"Saha, Brar and Basak Pharmacy",23.400203,86.500393,Kirari Suleman Nagar,Gujarat
+1902,"Karan, Kothari and Setty Pharmacy",9.522242,79.98574,Surat,Rajasthan
+1903,Dey-Jha Pharmacy,28.803384,70.915802,Hyderabad,Telangana
+1904,Bhalla PLC Pharmacy,30.352216,68.150262,Jabalpur,Karnataka
+1905,"Ranganathan, Venkatesh and Koshy Pharmacy",23.960224,94.943891,Purnia,Mizoram
+1906,"Ganesh, Balan and Babu Pharmacy",19.800316,95.115931,Hajipur,Madhya Pradesh
+1907,Balasubramanian-Brar Pharmacy,33.473589,81.846007,Chapra,Uttarakhand
+1908,Ramakrishnan Inc Pharmacy,13.784223,95.953507,Nashik,Arunachal Pradesh
+1909,Sekhon Ltd Pharmacy,17.313863,86.73104,Ludhiana,Uttar Pradesh
+1910,"Rao, Joshi and Srinivasan Pharmacy",34.330172,70.594361,Ambarnath,Bihar
+1911,Loke-Sathe Pharmacy,24.649867,83.519416,Raurkela Industrial Township,Chhattisgarh
+1912,Hayre-Mander Pharmacy,28.970413,95.163412,Guntur,Nagaland
+1913,Solanki-Dhillon Pharmacy,34.483662,73.076878,Karaikudi,Rajasthan
+1914,Sandhu-Rout Pharmacy,33.585104,73.097873,Ulhasnagar,Chhattisgarh
+1915,Kaul Ltd Pharmacy,34.66941,96.917982,Sikar,West Bengal
+1916,"Balay, Jha and Chaudry Pharmacy",19.512843,82.366133,Ludhiana,Bihar
+1917,Kapur-Jaggi Pharmacy,35.161654,95.90181,Bharatpur,Manipur
+1918,"Wagle, Chada and Lad Pharmacy",34.855151,93.425552,Kavali,Bihar
+1919,"Kata, Char and Basu Pharmacy",8.268748,84.470894,Patiala,Himachal Pradesh
+1920,Mandal-Andra Pharmacy,11.11172,96.506823,Dehri,Chhattisgarh
+1921,"Bains, Bail and Acharya Pharmacy",16.252288,96.683885,Chittoor,Mizoram
+1922,"Kari, Venkatesh and Chaudry Pharmacy",23.755714,82.32346,Imphal,Telangana
+1923,"Gill, Soman and Shetty Pharmacy",35.218255,92.680732,Hapur,Goa
+1924,Hayer LLC Pharmacy,21.572602,73.591531,Ambattur,Arunachal Pradesh
+1925,"Ranganathan, Behl and Sandal Pharmacy",11.266756,72.712334,Sultan Pur Majra,Kerala
+1926,Badal Ltd Pharmacy,21.30852,75.460682,Berhampur,Kerala
+1927,Kuruvilla-Dani Pharmacy,13.399773,89.361919,Dehradun,Uttar Pradesh
+1928,Ram PLC Pharmacy,30.932262,84.465655,Dewas,Kerala
+1929,Das-Banerjee Pharmacy,29.9612,73.089353,Nellore,Sikkim
+1930,Mannan-Gandhi Pharmacy,32.828249,94.01424,Raurkela Industrial Township,Jharkhand
+1931,De-Lalla Pharmacy,31.982705,82.943139,Thrissur,Maharashtra
+1932,"Devan, Dube and Chopra Pharmacy",10.515395,87.40842,Bareilly,Manipur
+1933,Soman-Tailor Pharmacy,13.358655,72.077744,Bhiwani,Sikkim
+1934,"Johal, Bedi and Yogi Pharmacy",17.384448,75.193365,Rourkela,Odisha
+1935,"Vasa, Jain and Lall Pharmacy",15.562773,74.830116,Mysore,Gujarat
+1936,Bakshi-Basak Pharmacy,29.858943,95.66701,Bidhannagar,Bihar
+1937,Dash Inc Pharmacy,16.756429,88.963593,Raebareli,Assam
+1938,Sengupta PLC Pharmacy,8.331636,86.956818,Satna,Andhra Pradesh
+1939,Sem and Sons Pharmacy,28.090289,69.801606,Aligarh,Rajasthan
+1940,"Goda, Ghosh and Wali Pharmacy",11.428521,76.897384,North Dumdum,Uttar Pradesh
+1941,"Sarna, Hegde and Kala Pharmacy",19.757082,82.573094,Srinagar,Uttarakhand
+1942,Goyal-Sangha Pharmacy,33.958433,88.403154,Udaipur,Madhya Pradesh
+1943,Date and Sons Pharmacy,17.018361,71.405057,Karnal,Manipur
+1944,"Kurian, Chowdhury and Kar Pharmacy",34.567781,76.55609,Bhiwandi,Mizoram
+1945,Arora-Amble Pharmacy,25.824138,74.354729,Kumbakonam,Bihar
+1946,Basak-Sura Pharmacy,11.873495,72.442381,Tadipatri,Karnataka
+1947,Kakar Inc Pharmacy,29.68431,85.566429,Sasaram,Odisha
+1948,"Sachar, Dutta and Desai Pharmacy",20.059523,83.927801,Kharagpur,Himachal Pradesh
+1949,Bhandari PLC Pharmacy,21.654014,83.588013,Gulbarga,Tamil Nadu
+1950,Badal-Sinha Pharmacy,27.258739,74.333937,Nashik,Kerala
+1951,Shroff LLC Pharmacy,15.176497,89.887447,Amravati,Sikkim
+1952,Behl-Tata Pharmacy,33.320917,70.374239,Amaravati,Manipur
+1953,Kadakia and Sons Pharmacy,20.955691,88.409218,Gorakhpur,Haryana
+1954,Dalal Ltd Pharmacy,10.264979,84.360893,Thrissur,Jharkhand
+1955,Lall and Sons Pharmacy,9.790983,83.881828,Kalyan-Dombivli,Himachal Pradesh
+1956,Venkatesh Inc Pharmacy,22.659125,84.608349,Anantapur,Nagaland
+1957,"Kota, Ben and Venkatesh Pharmacy",12.345719,77.515411,Alappuzha,Tripura
+1958,Saxena and Sons Pharmacy,23.089905,71.370961,Gopalpur,Maharashtra
+1959,Halder-Chada Pharmacy,13.956643,84.911283,Uluberia,Andhra Pradesh
+1960,Barman-Sharma Pharmacy,10.637308,82.800885,Asansol,Himachal Pradesh
+1961,Atwal-Wadhwa Pharmacy,31.45207,81.149537,Etawah,Rajasthan
+1962,Ram-Hegde Pharmacy,22.884187,81.247156,Kharagpur,Assam
+1963,Kadakia and Sons Pharmacy,9.674367,81.408971,Indore,Mizoram
+1964,Dhillon-Doshi Pharmacy,31.400545,88.975122,Berhampore,Tripura
+1965,"Kale, Thakkar and Lad Pharmacy",19.482513,91.677144,Guntakal,Mizoram
+1966,"Yogi, Bhatnagar and Yadav Pharmacy",29.62833,84.771027,Nanded,Manipur
+1967,Rege-Choudhary Pharmacy,9.313404,77.991337,Nangloi Jat,Uttarakhand
+1968,Yogi-Basak Pharmacy,9.849037,96.829586,Patna,Chhattisgarh
+1969,Gara PLC Pharmacy,35.102901,70.001555,Rohtak,Assam
+1970,"Bains, Kapoor and Dhaliwal Pharmacy",35.079491,68.920311,Bongaigaon,Madhya Pradesh
+1971,Solanki Ltd Pharmacy,19.857141,90.30019,Buxar,Arunachal Pradesh
+1972,Barad-Sachdeva Pharmacy,30.209003,96.371665,Ozhukarai,Uttarakhand
+1973,Dube-Dass Pharmacy,26.730544,80.190496,Coimbatore,Meghalaya
+1974,Talwar PLC Pharmacy,36.792841,79.091909,Mysore,Arunachal Pradesh
+1975,"Buch, Gola and Dhillon Pharmacy",33.218988,94.296252,Haldia,Manipur
+1976,Chopra Group Pharmacy,18.89372,87.79918,Bokaro,Goa
+1977,"Krishnan, Rastogi and Khalsa Pharmacy",27.191984,83.639708,Chittoor,Madhya Pradesh
+1978,Iyer-Som Pharmacy,26.952489,78.085327,Muzaffarnagar,Karnataka
+1979,Varghese-Balasubramanian Pharmacy,13.175735,83.580496,Kolhapur,Chhattisgarh
+1980,Rana-Dave Pharmacy,23.336434,89.107886,Mahbubnagar,Haryana
+1981,"Kothari, Devan and Golla Pharmacy",14.458016,68.100726,Lucknow,Goa
+1982,Saraf Group Pharmacy,8.659324,76.652527,Bidhannagar,Punjab
+1983,"Majumdar, Kata and Bhardwaj Pharmacy",27.531496,83.788915,Junagadh,Assam
+1984,Kashyap-Agate Pharmacy,23.426075,91.877453,Bhusawal,Manipur
+1985,"Bajwa, Sem and Madan Pharmacy",15.177849,78.038632,Karimnagar,Meghalaya
+1986,Wali-Golla Pharmacy,15.993842,95.1849,Visakhapatnam,Manipur
+1987,Bal LLC Pharmacy,29.025694,71.272495,Machilipatnam,Haryana
+1988,Mall-Wali Pharmacy,31.474867,80.157977,Vadodara,Bihar
+1989,Sachar and Sons Pharmacy,30.215551,93.628942,Shahjahanpur,Assam
+1990,"Dash, Bumb and Das Pharmacy",8.453728,73.976367,Kadapa,Jharkhand
+1991,"Savant, Agarwal and Dugal Pharmacy",10.926005,68.973712,Raurkela Industrial Township,Manipur
+1992,Dani-Kothari Pharmacy,25.335762,88.395302,Rohtak,Odisha
+1993,Srinivasan PLC Pharmacy,9.411613,89.475691,Gopalpur,Punjab
+1994,Edwin-Bali Pharmacy,19.665695,74.795839,Ahmednagar,Kerala
+1995,Dayal and Sons Pharmacy,14.300807,93.048177,Faridabad,Tripura
+1996,"Swamy, Malhotra and Bhalla Pharmacy",9.636877,82.61298,Ratlam,Manipur
+1997,Lad-Bhalla Pharmacy,16.38864,91.657801,Srikakulam,Uttar Pradesh
+1998,Keer Ltd Pharmacy,29.214007,77.248207,Loni,Tripura
+1999,Sachar Inc Pharmacy,25.339613,87.503425,Ramagundam,Gujarat
+2000,Saxena-Dixit Pharmacy,17.299288,76.751169,Nangloi Jat,Uttarakhand
